@@ -1,233 +1,233 @@
 {
- "updated": "2026-12-07T08:04:14+00:00",
+ "updated": "2026-12-08T01:58:01+00:00",
  "items": [
   {
-   "topic": "balun",
-   "traffic_label": "200+",
-   "traffic": 200,
-   "published": "2026-12-07T07:50:00+00:00",
+   "topic": "chris pratt",
+   "traffic_label": "2000+",
+   "traffic": 2000,
+   "published": "2026-12-08T01:40:00+00:00",
    "news": [
     {
-     "title": "Where to Buy IShowSpeed’s Balun SPD-01 Shoe",
-     "url": "https://www.soleretriever.com/news/articles/where-to-buy-ishowspeed-balun-spd-01-shoe-release-date-december-2026",
-     "source": "Sole Retriever"
-    },
-    {
-     "title": "iShowSpeed’s Next Arena? His Own Sneaker Brand—and a Run at the 2028 Olympics",
-     "url": "https://www.teenvogue.com/story/i-show-speed-cover-2026",
-     "source": "Teen Vogue"
-    },
-    {
-     "title": "Can Virality Create a Sportswear Empire?",
-     "url": "https://www.businessoffashion.com/briefings/sports/can-virality-create-a-sportswear-empire/",
-     "source": "The Business of Fashion"
-    }
-   ]
-  },
-  {
-   "topic": "jo bachay hain sang samait lo",
-   "traffic_label": "100+",
-   "traffic": 100,
-   "published": "2026-12-07T07:50:00+00:00",
-   "news": [
-    {
-     "title": "'Mann Mayal in a parallel universe': Maya Ali, Hamza Abbasi reunite after a decade for Netflix debut",
-     "url": "https://tribune.com.pk/story/2643877/mann-mayal-in-a-parallel-universe-maya-ali-hamza-abbasi-reunite-after-a-decade-for-netflix-debut",
-     "source": "The Express Tribune"
-    },
-    {
-     "title": "Fawad Khan and Mahira Khan Bring Pakistan Into Netflix Top 10",
-     "url": "https://cwibc.co.id/en/fawad-mahira-netflix-top-ten",
-     "source": "cwibc.co.id"
-    },
-    {
-     "title": "Weekly Roundup: Netflix's Pakistani Series to Avengers Queues",
-     "url": "https://www.urdupoint.com/showbiz/en/weekly-roundup/weekly-roundup-december-1-6-2026-netflix-pakistani-series-avengers-queues.html",
-     "source": "UrduPoint"
-    }
-   ]
-  },
-  {
-   "topic": "snl skit jensen huang",
-   "traffic_label": "10000+",
-   "traffic": 10000,
-   "published": "2026-12-07T07:40:00+00:00",
-   "news": [
-    {
-     "title": "On ‘S.N.L.’: Bowen Yang, Kate McKinnon Return, Joining Amanda Seyfried",
-     "url": "https://www.nytimes.com/2026/12/06/arts/television/snl-bowen-yang-kate-mckinnon-amanda-seyfried.html",
-     "source": "The New York Times"
-    },
-    {
-     "title": "SNL Gets Why the Jensen Huang Scandal Is So Addictive",
-     "url": "https://www.theatlantic.com/culture/2026/12/snl-jensen-huang-senate-cold-open/689691/",
-     "source": "The Atlantic"
-    },
-    {
-     "title": "Kate McKinnon Breaks All-Time Saturday Night Live Record In Surprise Cameo",
-     "url": "https://www.imdb.com/news/ni66143038/?ref_=ttnw_art_perm",
-     "source": "IMDb"
-    }
-   ]
-  },
-  {
-   "topic": "game awards",
-   "traffic_label": "200+",
-   "traffic": 200,
-   "published": "2026-12-07T07:40:00+00:00",
-   "news": [
-    {
-     "title": "Resident Evil Veronica Teased For The Game Awards",
-     "url": "https://www.nintendolife.com/news/2026/12/resident-evil-veronica-teased-for-the-game-awards",
-     "source": "Nintendo Life"
-    },
-    {
-     "title": "Resident Evil Veronica could be released in the fall of 2027 due to problems Resident Evil Requiem",
-     "url": "https://en.gamegpu.com/news/igry/resident-evil-veronica-perenesli-na-konets-2027-iz-za-kritiki-igrokov-resident-evil-requiem",
-     "source": "GameGPU"
-    },
-    {
-     "title": "Geoff Keighley invites to Rockfort Island for Resident Evil",
-     "url": "https://virus.hr/en/news/geoff-keighley-invites-us-to-rockfort-island",
-     "source": "virus.hr"
-    }
-   ]
-  },
-  {
-   "topic": "sam altman",
-   "traffic_label": "100+",
-   "traffic": 100,
-   "published": "2026-12-07T07:40:00+00:00",
-   "news": [
-    {
-     "title": "OpenAI CEO Sam Altman says humanity ‘on the eve of the singularity’",
-     "url": "https://www.aljazeera.com/economy/2026/12/7/openai-ceo-sam-altman-says-humanity-on-the-eve-of-the-singularity",
-     "source": "Al Jazeera"
-    },
-    {
-     "title": "Sam Altman says startups with '3 founders and a fleet of AI agents' offer a glimpse of the future economy",
-     "url": "https://www.businessinsider.com/sam-altman-openai-agents-startups-future-economy-business-2026-12",
-     "source": "Business Insider"
-    },
-    {
-     "title": "Sam Altman says the singularity is near. Good luck forecasting the economy.",
-     "url": "https://digg.com/ai/7kuzs2ma",
-     "source": "Digg"
-    }
-   ]
-  },
-  {
-   "topic": "nvidia stock market",
-   "traffic_label": "500+",
-   "traffic": 500,
-   "published": "2026-12-07T07:20:00+00:00",
-   "news": [
-    {
-     "title": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-stocks-tumble-5-nvidia-013108846.html",
-     "source": "Yahoo Finance"
-    },
-    {
-     "title": "Taiwan working with US to investigate transshipment of AI servers to China",
-     "url": "https://www.reuters.com/world/china/taiwan-working-with-us-investigate-transshipment-ai-servers-china-2026-12-06/",
-     "source": "Reuters"
-    },
-    {
-     "title": "Taiwan mulling tighter export controls for chips",
-     "url": "https://www.taipeitimes.com/News/front/archives/2026/12/07/2003869007",
-     "source": "Taipei Times"
-    }
-   ]
-  },
-  {
-   "topic": "john wick",
-   "traffic_label": "500+",
-   "traffic": 500,
-   "published": "2026-12-07T07:20:00+00:00",
-   "news": [
-    {
-     "title": "All 4 of Keanu Reeves’ Blockbuster 'John Wick' Movies Are Now Streaming for Free",
-     "url": "https://www.yahoo.com/entertainment/movies/articles/4-keanu-reeves-blockbuster-john-003700299.html",
+     "title": "Celebrity Chris Pratt Gives Four-Year-Old Cancer Patient A Special Surprise During New York Hospital Visit",
+     "url": "https://www.yahoo.com/lifestyle/videos/celebrity-chris-pratt-gives-four-220041576.html",
      "source": "Yahoo"
     },
     {
-     "title": "John Wick Officially Leaves Keanu Reeves Behind With New Movie",
-     "url": "https://collider.com/caine-next-john-wick-movie-no-keanu-reeves/",
-     "source": "Collider"
+     "title": "Jocko Willink Has a Story to Tell. It’s Not His Own.",
+     "url": "https://www.readtheprofile.com/p/jocko-willink-profile-way-of-the-warrior-kid",
+     "source": "The Profile | Polina Pompliano"
     },
     {
-     "title": "Keanu Reeves’ Original ‘John Wick’ Movie Is Officially Streaming for Free",
-     "url": "https://www.imdb.com/news/ni66136932/?ref_=nmnw_art_perm",
-     "source": "IMDb"
+     "title": "Chris Pratt Reveals Phrase from 'Way of the Warrior Kid' That Every Child Needs to Hear",
+     "url": "https://cbn.com/news/entertainment/chris-pratt-reveals-phrase-way-warrior-kid-every-child-needs-hear",
+     "source": "CBN News"
     }
    ]
   },
   {
-   "topic": "vladimir putin",
-   "traffic_label": "5000+",
-   "traffic": 5000,
-   "published": "2026-12-07T07:20:00+00:00",
+   "topic": "brevyn spann-ford",
+   "traffic_label": "500+",
+   "traffic": 500,
+   "published": "2026-12-08T01:40:00+00:00",
    "news": [
     {
-     "title": "Ukraine's Zelenskiy urges US to change tactics on Russia",
-     "url": "https://www.reuters.com/business/aerospace-defense/ukraines-zelenskiy-urges-us-change-tactics-russia-2026-12-06/",
-     "source": "Reuters"
+     "title": "Who Should I Start? Isaiah Likely or Brevyn Spann-Ford",
+     "url": "https://fantasyfootballcalculator.com/start/isaiah-likely-or-brevyn-spann-ford",
+     "source": "Fantasy Football Calculator"
     },
     {
-     "title": "Putin Set To Skip Trump-hosted G20 Summit In Florida",
-     "url": "https://www.barrons.com/news/putin-set-to-skip-trump-hosted-g20-summit-in-florida-e75319c3",
-     "source": "Barron's"
+     "title": "Who Should I Start? Darren Waller or Brevyn Spann-Ford",
+     "url": "https://fantasyfootballcalculator.com/start/darren-waller-or-brevyn-spann-ford",
+     "source": "Fantasy Football Calculator"
     },
     {
-     "title": "Anthony Albanese to visit Mar-a-Lago for first time as Donald Trump relocates G20 dinner",
-     "url": "https://www.theguardian.com/australia-news/2026/dec/05/anthony-albanese-visit-mar-a-lago-first-time-donald-trump-relocates-g20-dinner-ntwnfb",
-     "source": "The Guardian"
+     "title": "Eagles inactives: DeVonta Smith good to go vs. Cardinals",
+     "url": "https://www.nbcsportsphiladelphia.com/nfl/philadelphia-eagles/inactives-devonta-smith-dallas-goedert-marcus-epps-tank-bigsby/772306/",
+     "source": "NBC Sports Philadelphia"
     }
    ]
   },
   {
-   "topic": "final fantasy vii 2027 midgar return",
+   "topic": "avengers doomsday release date",
+   "traffic_label": "500+",
+   "traffic": 500,
+   "published": "2026-12-08T01:40:00+00:00",
+   "news": [
+    {
+     "title": "‘The Simpsons vs. The Future: The Movie’ Officially Announced",
+     "url": "https://thewaltdisneycompany.com/news/simpsons-movie-teaser-trailer/",
+     "source": "The Walt Disney Company"
+    },
+    {
+     "title": "‘The Simpsons Movie 2’ Trailer Parodies ‘Avengers: Doomsday’ With Homer as Captain America, Reveals Title ‘The Simpsons vs. The Future’",
+     "url": "https://variety.com/2026/tv/news/simpsons-movie-2-trailer-avengers-doomsday-1236825406/",
+     "source": "Variety"
+    },
+    {
+     "title": "Homer suits up as Captain America, Bart goes Thor in 'The Simpsons vs. The Future' teaser",
+     "url": "https://abc7.com/20129295/",
+     "source": "ABC7 Los Angeles"
+    }
+   ]
+  },
+  {
+   "topic": "ceedee lamb",
+   "traffic_label": "10000+",
+   "traffic": 10000,
+   "published": "2026-12-08T01:30:00+00:00",
+   "news": [
+    {
+     "title": "What makes Seahawks star Jaxon Smith-Njigba the best receiver in the NFL?",
+     "url": "https://www.espn.com/nfl/story/_/id/50695748/seattle-seahawks-makes-jaxon-smith-njigba-good",
+     "source": "ESPN"
+    },
+    {
+     "title": "Cowboys Still Uncertain on Star’s Jaxson Smith-Njigba ‘Challenge’ in Week 13",
+     "url": "https://sports.yahoo.com/nfl/articles/cowboys-still-uncertain-star-jaxson-000055276.html",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "Mailbag: Will Porter Jr. shadow Smith-Njigba?",
+     "url": "https://www.dallascowboys.com/news/mailbag-will-porter-jr-shadow-smith-njigba",
+     "source": "Dallas Cowboys | Official Site of the Dallas Cowboys"
+    }
+   ]
+  },
+  {
+   "topic": "boston blue",
+   "traffic_label": "500+",
+   "traffic": 500,
+   "published": "2026-12-08T01:30:00+00:00",
+   "news": [
+    {
+     "title": "CBS Entertainment | Boston Blue | Bloodlines",
+     "url": "https://www.paramountpressexpress.com/cbs-entertainment/shows/boston-blue/video/?watch=u3fahtpg4f",
+     "source": "Paramount Press Express"
+    },
+    {
+     "title": "When Does ‘Boston Blue’ Return With New Episodes?",
+     "url": "https://www.imdb.com/news/ni66145040/?ref_=int_nwr_1",
+     "source": "IMDb"
+    },
+    {
+     "title": "CBS Officially Pulls ‘Boston Blue’ From Schedules in the Middle of a 3-Part Event",
+     "url": "https://collider.com/boston-blue-season-2-cbs-hiatus-three-part-event-december-2026/",
+     "source": "Collider"
+    }
+   ]
+  },
+  {
+   "topic": "abc",
+   "traffic_label": "1000+",
+   "traffic": 1000,
+   "published": "2026-12-08T01:30:00+00:00",
+   "news": [
+    {
+     "title": "I couldn’t stop doomscrolling. Then I found the ultimate anti-screen time hack.",
+     "url": "https://www.bostonglobe.com/2026/12/03/magazine/sewing-phone-hack/",
+     "source": "The Boston Globe"
+    },
+    {
+     "title": "Tools to help you take control back from doomscrolling",
+     "url": "https://www.yahoo.com/news/videos/tools-help-control-back-doomscrolling-175702440.html",
+     "source": "Yahoo"
+    },
+    {
+     "title": "Want to lower your screen time? Try these hobbies",
+     "url": "https://www.deseret.com/lifestyle/2026/12/05/low-effort-hobbies-to-get-you-off-your-phone/",
+     "source": "Deseret News"
+    }
+   ]
+  },
+  {
+   "topic": "scott kupor opm federal employee disclosure",
+   "traffic_label": "500+",
+   "traffic": 500,
+   "published": "2026-12-08T01:30:00+00:00",
+   "news": [
+    {
+     "title": "Trump admin signs off on NDA for federal employees",
+     "url": "https://www.politico.com/news/2026/12/07/trump-admin-signs-off-on-nda-for-federal-employees-01196177",
+     "source": "Politico"
+    },
+    {
+     "title": "White House advances NDA for federal employees amid leak concerns",
+     "url": "https://thehill.com/homenews/administration/6264487-opm-federal-employee-nda-rule/",
+     "source": "The Hill"
+    },
+    {
+     "title": "Trump Administration Rewrites Federal Worker NDAs After Backlash",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-07/trump-administration-rewrites-federal-worker-ndas-after-backlash",
+     "source": "Bloomberg.com"
+    }
+   ]
+  },
+  {
+   "topic": "demarcus lawrence",
+   "traffic_label": "500+",
+   "traffic": 500,
+   "published": "2026-12-08T01:30:00+00:00",
+   "news": [
+    {
+     "title": "Cowboys visit old friend in Seattle with a much different defense",
+     "url": "https://www.bloggingtheboys.com/dallas-cowboys-analysis/229425/seattle-seahawks-defense-demarcus-lawrence",
+     "source": "Blogging The Boys"
+    },
+    {
+     "title": "Seahawks' DeMarcus Lawrence: Good to go for MNF",
+     "url": "https://www.cbssports.com/fantasy/football/news/seahawks-demarcus-lawrence-good-to-go-for-mnf/",
+     "source": "CBS Sports"
+    },
+    {
+     "title": "Cowboys Headlines: Prescott previews D-Law reunion; Aubrey details laces-out snafu",
+     "url": "https://sports.yahoo.com/nfl/articles/cowboys-headlines-prescott-previews-d-110624800.html",
+     "source": "Yahoo Sports"
+    }
+   ]
+  },
+  {
+   "topic": "santiago olin preciado-cruz",
    "traffic_label": "200+",
    "traffic": 200,
-   "published": "2026-12-07T07:20:00+00:00",
+   "published": "2026-12-08T01:30:00+00:00",
    "news": [
     {
-     "title": "Final Fantasy Officially Returns to Midgar in New 2027 Release",
-     "url": "https://www.polygon.com/final-fantasy-7-revelation-midgar-2027/",
-     "source": "Polygon.com"
+     "title": "Remembering Santiago Olin Preciado-Cruz, 19-year-old UC Berkeley student who studied the stars and his people's struggles",
+     "url": "https://www.berkeleyside.org/2026/12/07/remembering-santiago-olin-preciado-cruz-19-year-old-uc-berkeley-student-who-studied-the-stars-and-his-peoples-struggles",
+     "source": "Berkeleyside"
     },
     {
-     "title": "Final Fantasy 7 Remake: Traces Of Two Pasts Releases March 2027",
-     "url": "https://opencritic.com/news/40615/final-fantasy-7-remake-traces-of-two-pasts-releases-march-2027",
-     "source": "OpenCritic"
+     "title": "Tragic details emerge about death of ‘gifted’ California college student after body found in elite university’s library",
+     "url": "https://www.yahoo.com/news/us/articles/tragic-details-emerge-death-gifted-171908350.html",
+     "source": "Yahoo"
     },
     {
-     "title": "Square Enix Sets Final Fantasy 7 Novel for March 2027",
-     "url": "https://demokratis.co.id/en/final-fantasy-seven-novel-release",
-     "source": "Demokratis.co.id"
+     "title": "19-year-old UC Berkeley student who died at Person of Color co-op was ‘movement everywhere he went’",
+     "url": "https://www.dailycal.org/news/campus/student-life/19-year-old-uc-berkeley-student-who-died-at-person-of-color-co-op-was/article_5ce0eba0-b770-49e9-8cab-0a5e96b362b1.html",
+     "source": "Daily Cal"
     }
    ]
   },
   {
-   "topic": "gta 6 chapter 4 mission list",
-   "traffic_label": "100+",
-   "traffic": 100,
-   "published": "2026-12-07T07:20:00+00:00",
+   "topic": "charbonnet",
+   "traffic_label": "2000+",
+   "traffic": 2000,
+   "published": "2026-12-08T01:20:00+00:00",
    "news": [
     {
-     "title": "5 Best GTA 6 Missions, Ranked",
-     "url": "https://www.svg.com/2335259/gta-6-best-missions-ranked/",
-     "source": "SVG"
+     "title": "AFC playoff picture: Forecasting seed Nos. No. 6 and 7 after 'SNF' in Week 13 | 'NFL GameDay Final'",
+     "url": "https://www.nfl.com/videos/afc-playoff-picture-forecasting-seed-nos-no-6-and-7-after-snf-in-week-13-nfl-gameday-final",
+     "source": "NFL.com"
     },
     {
-     "title": "GTA 6 Chapter 5 Mission List - Every Mission in GTA 6 Chapter 5 in Order",
-     "url": "https://insider-gaming.com/gta-6-chapter-5-mission-list-every-mission-in-gta-6-chapter-5-in-order/",
-     "source": "Insider Gaming"
+     "title": "Week 13 Monday night inactives: Dallas Cowboys at Seattle Seahawks",
+     "url": "https://www.nfl.com/news/week-13-monday-night-inactives-dallas-cowboys-at-seattle-seahawks?remove_header",
+     "source": "NFL.com"
     },
     {
-     "title": "GTA 6 Locks Cheats Until Players Finish the Campaign",
-     "url": "https://bsinews.id/en/gta-6-campaign-save-cheats",
-     "source": "bsinews.id"
+     "title": "UK and Ireland Week 14 Broadcast Games",
+     "url": "https://www.nfl.com/news/uk-and-ireland-week-14-broadcast-games",
+     "source": "NFL.com"
     }
    ]
   }
