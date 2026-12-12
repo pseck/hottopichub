@@ -1,219 +1,235 @@
 {
- "updated": "2026-12-11T15:02:13+00:00",
+ "updated": "2026-12-12T09:31:49+00:00",
  "items": [
   {
-   "topic": "winston duke",
-   "traffic_label": "500+",
-   "traffic": 500,
-   "published": "2026-12-11T14:30:00+00:00",
+   "topic": "dortmund",
+   "traffic_label": "100+",
+   "traffic": 100,
+   "published": "2026-12-12T09:10:00+00:00",
    "news": [
     {
-     "title": "Hugh Jackman Seemingly Confirmed For Avengers: Doomsday By Black Panther Star",
-     "url": "https://www.imdb.com/news/ni66145617/?ref_=int_nwr_7",
-     "source": "IMDb"
+     "title": "Bundesliga im Liveticker: Borussia Dortmund kann Tabellenführung ausbauen",
+     "url": "https://www.focus.de/sport/fussball/bundesliga-im-liveticker-borussia-dortmund-kann-tabellenfuehrung-ausbauen_ac861393-b6a8-4706-b5d9-f5f681c9e973.html",
+     "source": "FOCUS online"
     },
     {
-     "title": "Avengers: Doomsday’s Joe Russo May Have Just Spoiled Huge MCU Movie Cameo, Watch Video",
-     "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-joe-russo-may-221524067.html",
+     "title": "Was für den BVB spricht – und was Augsburg gefährlich macht",
+     "url": "https://www.bvb.de/de/de/aktuelles/news/news.html/2026/12/11/Was-fuer-den-BVB-spricht-und-was-Augsburg-gefaehrlich-macht.html",
+     "source": "BVB.de"
+    },
+    {
+     "title": "Fußball-Bundesliga: Baums Erinnerungen an ein Dortmunder Stadionhighlight",
+     "url": "https://www.zeit.de/news/2026-12/11/baums-erinnerungen-an-ein-dortmunder-stadionhighlight",
+     "source": "DIE ZEIT"
+    }
+   ]
+  },
+  {
+   "topic": "iren stock",
+   "traffic_label": "100+",
+   "traffic": 100,
+   "published": "2026-12-12T09:10:00+00:00",
+   "news": [
+    {
+     "title": "IREN’s 82% Selloff, Explained. Plus, Nic Carter on Bitcoin’s Security Threat and How Supertake Turns Predictions into Stock Portfolios",
+     "url": "https://finance.yahoo.com/video/iren-82-selloff-explained-plus-204235469.html",
+     "source": "Yahoo Finance"
+    },
+    {
+     "title": "Why IREN Stock Is Falling Again",
+     "url": "https://www.fool.com/investing/2026/12/11/why-iren-stock-is-falling-again/",
+     "source": "The Motley Fool"
+    },
+    {
+     "title": "IREN Stock Extends Downtrend as AI Data Center Financing Concerns Mount: What’s Happening?",
+     "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64088456/iren-stock-extends-downtrend-as-ai-data-center-financing-concerns-mount-whats-happening",
+     "source": "Benzinga"
+    }
+   ]
+  },
+  {
+   "topic": "coinbase",
+   "traffic_label": "100+",
+   "traffic": 100,
+   "published": "2026-12-12T09:10:00+00:00",
+   "news": [
+    {
+     "title": "Coinbase CEO Brian Armstrong Says Bitcoin Could Become AI's Preferred Currency — Echoes Elon Musk's Energy Thesis",
+     "url": "https://www.tradingview.com/news/stocktwits:dab7e664a094b:0-coinbase-ceo-brian-armstrong-says-bitcoin-could-become-ai-s-preferred-currency-echoes-elon-musk-s-energy-thesis/",
+     "source": "TradingView"
+    },
+    {
+     "title": "Chamath Palihapitiya’s AI Trade Has A Crypto Short — Burry Points To NVDA Jitters And Says Bitcoin Isn’t Worth $1K",
+     "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/chamath-palihapitiya-bets-against-crypto-burry-nvda-jitters-bitcoin-worth/cN5W25lR9tg",
+     "source": "Stocktwits"
+    },
+    {
+     "title": "Coinbase CEO Says Blockchain Will Shift Cryptography Faster Than Traditional Finance",
+     "url": "https://en.bloomingbit.io/feed/news/126449",
+     "source": "bloomingbit"
+    }
+   ]
+  },
+  {
+   "topic": "sabonis",
+   "traffic_label": "100+",
+   "traffic": 100,
+   "published": "2026-12-12T09:10:00+00:00",
+   "news": [
+    {
+     "title": "What If the Trail Blazers Traded for Domantas Sabonis?",
+     "url": "https://www.blazersedge.com/trail-blazers-analysis/119608/portland-trail-blazers-trades-domantas-sabonis-rumors-sacramento-kings-stats",
+     "source": "Blazer's Edge"
+    },
+    {
+     "title": "Blazers Mailbag: Domantas Sabonis Trade Fit Weighed Ahead of December 15",
+     "url": "https://m.dongqiudi.com/en/news/402092",
+     "source": "懂球帝"
+    },
+    {
+     "title": "Kings reportedly open to Domantas Sabonis trade for these two big men",
+     "url": "https://www.nbcsportsbayarea.com/nba/sacramento-kings/domantas-sabonis-trade-speculation/1987346/",
+     "source": "NBC Sports Bay Area & California"
+    }
+   ]
+  },
+  {
+   "topic": "weather philadelphia",
+   "traffic_label": "500+",
+   "traffic": 500,
+   "published": "2026-12-12T09:10:00+00:00",
+   "news": [
+    {
+     "title": "Philly sets a record for its latest official freeze, and it might not happen until January",
+     "url": "https://www.inquirer.com/weather/philadelphia-winter-weather-first-freeze-record-20261211.html",
+     "source": "Inquirer.com"
+    },
+    {
+     "title": "Sunshine will fade as storms move in late Thursday",
+     "url": "https://www.nbcphiladelphia.com/weather/early-morning-sunshine-will-fade-as-storms-move-in-late-thursday/4510651/",
+     "source": "NBC10 Philadelphia"
+    },
+    {
+     "title": "Near record long wait for first freeze in New York, Philly and DC",
+     "url": "https://weather.com/2026/12/09/news/weather/near-record-long-wait-for-first-freeze-in-new-york-philly-and-dc",
+     "source": "The Weather Channel"
+    }
+   ]
+  },
+  {
+   "topic": "duncan robinson",
+   "traffic_label": "100+",
+   "traffic": 100,
+   "published": "2026-12-12T09:10:00+00:00",
+   "news": [
+    {
+     "title": "Ausar Thompson should be an All-Star based on Duncan Robinson's praise",
+     "url": "https://pistonpowered.com/ausar-thompson-star-based-duncan-robinson-praise",
+     "source": "PistonPowered"
+    },
+    {
+     "title": "Without Cade Cunningham, the Pistons need Ausar Thompson in attack mode - The Athletic",
+     "url": "https://www.nytimes.com/athletic/7839630/2026/12/06/pistons-ausar-thompson-offense-injuries/",
+     "source": "The New York Times"
+    },
+    {
+     "title": "“They need to unleash him” – Baron Davis and Gilbert Arenas believe Pistons are holding Ausar Thompson back",
+     "url": "https://www.basketballnetwork.net/off-the-court/baron-davis-and-gilbert-arenas-believe-pistons-are-holding-ausar-thompson-back",
+     "source": "Basketball Network"
+    }
+   ]
+  },
+  {
+   "topic": "clima para amanhã",
+   "traffic_label": "100+",
+   "traffic": 100,
+   "published": "2026-12-12T09:10:00+00:00",
+   "news": [
+    {
+     "title": "Clima para amanhã em Florianópolis: umidade chega a 96% com pancadas isoladas",
+     "url": "https://novo2026.portaldoholanda.com.br/florianopolis/clima-para-amanha-em-florianopolis-umidade-chega-a-96-com-pancadas-isoladas",
+     "source": "Portal do Holanda"
+    },
+    {
+     "title": "Previsão do tempo hoje para Florianópolis (SC): sol com algumas nuvens; chove rápido durante o dia e à noite",
+     "url": "https://g1.globo.com/sc/santa-catarina/previsao-do-tempo/noticia/2026/12/12/previsao-do-tempo-hoje-para-florianopolis-sc-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
+     "source": "G1"
+    },
+    {
+     "title": "Previsão do tempo para Florianópolis hoje: alerta laranja de tempestade e leve queda nas temperaturas",
+     "url": "https://revistaforum.com.br/clima/florianopolis-previsao-09-12-2026/",
+     "source": "Revista Fórum"
+    }
+   ]
+  },
+  {
+   "topic": "porto fc",
+   "traffic_label": "100+",
+   "traffic": 100,
+   "published": "2026-12-12T09:00:00+00:00",
+   "news": [
+    {
+     "title": "Wirtz shines, but Liverpool's attacking dysfunction remains a concern",
+     "url": "https://www.espn.com/soccer/story/_/id/50735872/liverpools-inconsistent-attack-struggles-continue",
+     "source": "ESPN"
+    },
+    {
+     "title": "Joe Gomez: A disappointing and frustrating result - we have to bounce back quickly",
+     "url": "https://www.liverpoolfc.com/news/joe-gomez-a-disappointing-and-frustrating-result-we-have-to-bounce-back-quickly",
+     "source": "Liverpool FC"
+    },
+    {
+     "title": "Porto were brave, Liverpool hapless as Iraola’s side crumbled",
+     "url": "https://www.nytimes.com/athletic/7851301/2026/12/10/liverpool-porto-champions-league-analysis/",
+     "source": "The New York Times"
+    }
+   ]
+  },
+  {
+   "topic": "midterm election results senate",
+   "traffic_label": "100+",
+   "traffic": 100,
+   "published": "2026-12-12T08:50:00+00:00",
+   "news": [
+    {
+     "title": "Preliminary Voter Poll results in Senate races",
+     "url": "https://abc7news.com/live-updates/midterm-elections-2026-live-updates-election-results-key-races-us/20001292/entry/20013157/?userab=abcn_article_nfy_v2-691*v2_model_enabled-3729,otv_web_content_rec-539*variant_c_trending-2268,otv_web_topic-580*variant_b_topic_redesign-2509,follow_abcnews_otv_on_google-654*variant_c_share_plus_google_button-3496,otv_search_page_design_unification-546*variant_b_search_redesign-2300,follow_otv_on_google-683*variant_a_control-3659,otv_web_live-581*variant_b_live_redesign-2511,otv_web_content_rec_v2-703*variant_b_content_recs-3789,otvlink_abcnnav-576*variant_c_localnews-3316,abcn_verts_article_entry-747*variant_a_control-3997,abcn_verts_temporal_ctx-749*variant_a_control-4003,abcn_verts_carousel_pos-746*variant_b_mid-4044,abcn_verts_duration_badge-748*variant_a_control-4000",
+     "source": "ABC7 Bay Area"
+    },
+    {
+     "title": "U.S. House Elections 2026 Live Results: Democrats Win Control",
+     "url": "https://www.nbcnews.com/politics/2026-elections/house-results",
+     "source": "NBC News"
+    },
+    {
+     "title": "Democrats have now flipped 49 House seats. Here are all the districts that changed control in the midterms.",
+     "url": "https://www.cbsnews.com/news/house-districts-flipped-2026-midterm-elections/",
+     "source": "CBS News"
+    }
+   ]
+  },
+  {
+   "topic": "the young and the restless",
+   "traffic_label": "100+",
+   "traffic": 100,
+   "published": "2026-12-12T08:50:00+00:00",
+   "news": [
+    {
+     "title": "The Young and the Restless Spoiler Photos for Week of December 14",
+     "url": "https://www.yahoo.com/entertainment/tv/articles/young-restless-spoiler-photos-week-045847122.html",
      "source": "Yahoo"
     },
     {
-     "title": "Two Marvel Stars Tease Wolverine and Spider-Man Will Appear in Avengers: Doomsday",
-     "url": "https://www.polygon.com/avengers-doomsday-spider-man-wolverine-appear-tom-holland-hugh-jackman/",
-     "source": "Polygon.com"
+     "title": "First Look Photos: Y&R Spoiler Pics for the Week of December 14",
+     "url": "https://www.soapoperadigest.com/photos/first-look-photos-the-young-and-the-restless-spoiler-pics-for-the-week-of-december-14/",
+     "source": "Soap Opera Digest"
+    },
+    {
+     "title": "Victoria and Kyle Have a Close Call With Claire [Spoilers]",
+     "url": "https://www.aol.com/articles/victoria-kyle-close-call-claire-183000000.html",
+     "source": "AOL.com"
     }
    ]
-  },
-  {
-   "topic": "find my app police raid",
-   "traffic_label": "1000+",
-   "traffic": 1000,
-   "published": "2026-12-11T14:20:00+00:00",
-   "news": [
-    {
-     "title": "Denver grandma wins $601K after SWAT team raids home based on iPhone information",
-     "url": "https://denverite.com/2026/12/08/denver-grandma-montbello-swat-raid-lawsuit/",
-     "source": "Denverite"
-    },
-    {
-     "title": "Jury awards $601K to victim of SWAT search planned using Find My iPhone",
-     "url": "https://kdvr.com/news/local/jury-awards-601k-to-victim-of-swat-search-planned-using-find-my-iphone/",
-     "source": "KDVR"
-    },
-    {
-     "title": "Denver woman’s $3.76 million award in SWAT raid of her home becomes $601,000 in second trial",
-     "url": "https://www.denverpost.com/2026/12/09/denver-police-swat-raid-ruby-johnson-verdict/",
-     "source": "The Denver Post"
-    }
-   ]
-  },
-  {
-   "topic": "al kholood vs al-hilal",
-   "traffic_label": "1000+",
-   "traffic": 1000,
-   "published": "2026-12-11T14:20:00+00:00",
-   "news": [
-    {
-     "title": "Al Kholood vs Al Hilal: Saudi Pro League stats & head-to-head",
-     "url": "https://www.bbc.com/sport/football/live/c57427z0pvdvt",
-     "source": "BBC"
-    },
-    {
-     "title": "Al-Hilal Concludes Preparations for Al-Kholood Match",
-     "url": "https://alhilal.com/en/news/al-hilal-concludes-preparations-for-al-kholood-match",
-     "source": "الموقع الرسمي لنادي الهلال السعودي"
-    },
-    {
-     "title": "Two sudden injuries: Al-Hilal lose Bounou and Kanno's back-ups for Al-Kholood clash",
-     "url": "https://www.livescore.com/en/news/football/more/two-sudden-injuries-al-hilal-lose-bounou-and-kannos-back-ups-for-al-kholood-clash-goal/",
-     "source": "LiveScore"
-    }
-   ]
-  },
-  {
-   "topic": "rei sakamoto",
-   "traffic_label": "200+",
-   "traffic": 200,
-   "published": "2026-12-11T14:20:00+00:00",
-   "news": [
-    {
-     "title": "Kouame & Sakamoto battle for Next Gen ATP Finals SF qualification Friday",
-     "url": "https://www.atptour.com/en/news/kouame-sakamoto-landaluce-cina-next-gen-atp-finals-day-3-preview",
-     "source": "ATP Tour"
-    },
-    {
-     "title": "Kouame vs. Sakamoto Prediction at the Next Gen ATP Finals presented by PIF - Friday, December 11",
-     "url": "https://www.bleachernation.com/picks/2026/12/10/kouame-vs-sakamoto-prediction-at-the-next-gen-atp-finals-presented-by-pif-friday-december-11/",
-     "source": "Bleacher Nation"
-    },
-    {
-     "title": "NextGen ATP Finals RR previews and predictions: Kouame vs. Sakamoto, Blanch vs. Schwaerzler",
-     "url": "https://tenngrand.com/nextgen-atp-finals-tennis-previews-predictions-kouame-vs-sakamoto-blanch-schwaerzler/",
-     "source": "The Grandstand"
-    }
-   ]
-  },
-  {
-   "topic": "wccftech",
-   "traffic_label": "200+",
-   "traffic": 200,
-   "published": "2026-12-11T14:10:00+00:00",
-   "news": [
-    {
-     "title": "Microsoft Wants To Squeeze More AI Performance Out Of Existing GPUs With DirectX 12",
-     "url": "https://wccftech.com/microsoft-wants-to-squeeze-more-ai-performance-out-of-existing-gpus-with-directx-12/",
-     "source": "Wccftech"
-    },
-    {
-     "title": "Evolve 19.0 GPU Benchmark Tests DirectX 12 Neural Rendering, Shows Up to 9.6x Faster AI Inference",
-     "url": "https://thepcenthusiast.com/evolve-gpu-benchmark-directx-12-neural-rendering/",
-     "source": "ThePCEnthusiast"
-    },
-    {
-     "title": "DirectX 12 Shader Model 6.10 brings cross-vendor neural rendering tools, Wccftech reports",
-     "url": "https://digg.com/tech/zbzo7cgr",
-     "source": "Digg"
-    }
-   ]
-  },
-  {
-   "topic": "chess game",
-   "traffic_label": "10000+",
-   "traffic": 10000,
-   "published": "2026-12-11T14:10:00+00:00",
-   "news": [
-    {
-     "title": "Javokhir Sindarov Is the 21-Year-Old Who Rewrote the Book on Becoming World Chess Champion",
-     "url": "https://www.wsj.com/sports/chess-world-champion-sindarov-gukesh-a2e2108e",
-     "source": "WSJ"
-    },
-    {
-     "title": "WCC Round 13: Sindarov the 19th",
-     "url": "https://new.uschess.org/news/wcc-round-13-sindarov-19th",
-     "source": "US Chess.org"
-    },
-    {
-     "title": "'Sad and relieved at the same time' - Gukesh loses crown but gets his career back",
-     "url": "https://www.espn.in/chess/story/_/id/50747512/sad-relieved-same-gukesh-loses-crown-gets-career-back",
-     "source": "ESPN India"
-    }
-   ]
-  },
-  {
-   "topic": "al-qadsiah fc vs al fateh sc standings",
-   "traffic_label": "2000+",
-   "traffic": 2000,
-   "published": "2026-12-11T14:00:00+00:00",
-   "news": [
-    {
-     "title": "Construction complete for Aramco Stadium",
-     "url": "https://www.thestadiumbusiness.com/2026/12/10/construction-complete-for-aramco-stadium/",
-     "source": "The Stadium Business"
-    },
-    {
-     "title": "Historic win: Al-Qadsiah open Saudi Arabia's first World Cup stadium and move closer to Al-Hilal",
-     "url": "https://www.goal.com/en/news/historic-win-al-qadsiah-open-saudi-arabia-s-first-world-cup-stadium-and-move-closer-to-al-hilal/bltd458bf2d89b6238c",
-     "source": "Goal.com"
-    },
-    {
-     "title": "Saudi Arabia unveils new 2034 World Cup venue featuring extra-wide seats for plus-size fans",
-     "url": "https://k24.digital/sports/saudi-arabia-unveils-new-2034-world-cup-venue-featuring-extra-wide-seats-for-plus-size-fans",
-     "source": "K24 Digital"
-    }
-   ]
-  },
-  {
-   "topic": "anya taylor-joy",
-   "traffic_label": "500+",
-   "traffic": 500,
-   "published": "2026-12-11T14:00:00+00:00",
-   "news": [
-    {
-     "title": "Anya Taylor-Joy turns heads in two daring sheer gowns, including a striking nude illusion look in Paris",
-     "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/anya-taylor-joy-turns-heads-221527833.html",
-     "source": "Yahoo"
-    },
-    {
-     "title": "Anya Taylor-Joy’s best looks styled by Law Roach",
-     "url": "https://vogueadria.com/anya-taylor-joy-law-roach-collaboration/",
-     "source": "Vogue Adria"
-    },
-    {
-     "title": "Anya Taylor-Joy Brings Naked Dressing to Arrakis",
-     "url": "https://www.vogue.com/article/anya-taylor-joy-brings-naked-dressing-to-arrakis-2026-12-3",
-     "source": "Vogue"
-    }
-   ]
-  },
-  {
-   "topic": "3x3",
-   "traffic_label": "1000+",
-   "traffic": 1000,
-   "published": "2026-12-11T14:00:00+00:00",
-   "news": [
-    {
-     "title": "14 teams, one title: Why every team can win the World Tour Final",
-     "url": "https://www.fiba.basketball/en/news/14-teams-one-title-why-every-team-can-win-the-world-tour-final",
-     "source": "FIBA"
-    },
-    {
-     "title": "FIBA Men's 3X3 Basketball World Tour Final: Day 2 - Rio de Janeiro",
-     "url": "https://www.cbc.ca/player/play/video/9.7449951",
-     "source": "CBC"
-    },
-    {
-     "title": "Fourteen Teams Chase World Tour Glory in Brazil December 12-13",
-     "url": "https://cwibc.co.id/en/fiba-world-tour-final-niteroi-2026",
-     "source": "cwibc.co.id"
-    }
-   ]
-  },
-  {
-   "topic": "brad gerstner",
-   "traffic_label": "500+",
-   "traffic": 500,
-   "published": "2026-12-11T13:50:00+00:00",
-   "news": []
   }
  ]
 }
