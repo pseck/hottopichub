@@ -1,203 +1,235 @@
 {
- "updated": "2026-12-13T04:23:12+00:00",
+ "updated": "2026-12-13T21:30:20+00:00",
  "items": [
   {
-   "topic": "killing castro",
+   "topic": "pistons vs pacers",
    "traffic_label": "2000+",
    "traffic": 2000,
-   "published": "2026-12-13T04:10:00+00:00",
+   "published": "2026-12-13T21:10:00+00:00",
    "news": [
     {
-     "title": "‘Killing Castro’ Review: Plotting Against Fidel",
-     "url": "https://www.nytimes.com/2026/12/10/movies/killing-castro-review.html",
-     "source": "The New York Times"
+     "title": "Pacers vs Pistons Game Preview - Sunday, December 13",
+     "url": "https://pacers.com/news/preview-pacers-pistons-261213",
+     "source": "NBA.com"
     },
     {
-     "title": "‘Killing Castro’ Review: Al Pacino Leads Efforts to Eliminate the Cuban Leader in a Persuasive Thriller",
-     "url": "https://variety.com/2026/film/reviews/killing-castro-review-al-pacino-1236972252/",
-     "source": "Variety"
+     "title": "Detroit Pistons @ Indiana Pacers Odds",
+     "url": "https://sportsbook.fanduel.com/basketball/nba/detroit-pistons-@-indiana-pacers-36432290",
+     "source": "FanDuel Sportsbook"
     },
     {
-     "title": "'Killing Castro'; Gino at the Movies",
-     "url": "https://www.fox6now.com/video/fmc-b0q9ceyta2m1m7rg",
-     "source": "FOX6 News Milwaukee"
+     "title": "Pacers injury report brings concern with Tyrese Haliburton for game vs Pistons",
+     "url": "https://www.indystar.com/story/sports/nba/pacers/2026/12/12/tyrese-haliburton-injury-update-indiana-pacers-vs-detroit-pistons-cade-cunningham-out-jalen-duren/93211256007/",
+     "source": "IndyStar"
     }
    ]
   },
   {
-   "topic": "jalen johnson",
-   "traffic_label": "2000+",
-   "traffic": 2000,
-   "published": "2026-12-13T04:10:00+00:00",
+   "topic": "joe burrow",
+   "traffic_label": "5000+",
+   "traffic": 5000,
+   "published": "2026-12-13T21:10:00+00:00",
    "news": [
     {
-     "title": "76ers’ Dominick Barlow exits Magic clash with leg injury",
-     "url": "https://sports.yahoo.com/nba/articles/76ers-dominick-barlow-exits-magic-032901081.html",
+     "title": "Karlaftis recovers Burrow's fumble after football slips out of QB's hand in backfield",
+     "url": "https://www.nfl.com/videos/karlaftis-recovers-burrow-s-fumble-after-football-slips-out-of-qb-s-hand-in-backfield",
+     "source": "NFL.com"
+    },
+    {
+     "title": "Tom Brady says Joe Burrow fumble caused '100 percent (by) rain'",
+     "url": "https://sports.yahoo.com/nfl/articles/tom-brady-says-joe-burrow-191159769.html",
      "source": "Yahoo Sports"
     },
     {
-     "title": "Jalen Johnson (ankle) will not return Saturday",
-     "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-12/jalen-johnson-ankle-will-not-return-saturday",
+     "title": "'He's Gonna Try To Kill You' - Bengals Safety Highlights How Joe Burrow Attacks Secondaries",
+     "url": "https://www.si.com/nfl/bengals/onsi/he-s-gonna-try-to-kill-you-bengals-safety-highlights-how-joe-burrow-attacks-secondaries-01m8td8a1ftk",
+     "source": "Sports Illustrated"
+    }
+   ]
+  },
+  {
+   "topic": "nfl standings eagles",
+   "traffic_label": "2000+",
+   "traffic": 2000,
+   "published": "2026-12-13T21:10:00+00:00",
+   "news": [
+    {
+     "title": "There are so many bad things happening to Eagles in disaster 1st half vs. Colts",
+     "url": "https://sports.yahoo.com/nfl/articles/many-bad-things-happening-eagles-205019962.html",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "Eagles' Jalen Carter: Returns to fourth quarter",
+     "url": "https://www.cbssports.com/fantasy/football/news/eagles-jalen-carter-returns-to-fourth-quarter/",
+     "source": "CBS Sports"
+    },
+    {
+     "title": "Injuries stack up for the Eagles defense in the first half against the Colts",
+     "url": "https://www.bleedinggreennation.com/philadelphia-eagles-injuries/193517/injuries-stack-up-for-the-eagles-defense-in-the-first-half-against-the-colts",
+     "source": "Bleeding Green Nation"
+    }
+   ]
+  },
+  {
+   "topic": "bucs",
+   "traffic_label": "2000+",
+   "traffic": 2000,
+   "published": "2026-12-13T21:10:00+00:00",
+   "news": [
+    {
+     "title": "Bucs' social media team freaks out players with one simple question: 'This is a f—ing set up'",
+     "url": "https://www.foxnews.com/outkick-sports/bucs-social-media-freaks-players-simple-question-f-ing-set-up",
+     "source": "Fox News"
+    },
+    {
+     "title": "What Buccaneers Need To Do To Win NFC South Division Over Panthers",
+     "url": "https://sports.yahoo.com/nfl/articles/buccaneers-win-nfc-south-division-193322659.html",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "5 moments that could come back to haunt the Bucs",
+     "url": "https://www.tampabay.com/viewpoints/2026/12/08/tampa-bay-bucs-mnf-panthers-jalon-daniels-mike-evans/",
+     "source": "Tampa Bay Times"
+    }
+   ]
+  },
+  {
+   "topic": "adonai mitchell",
+   "traffic_label": "1000+",
+   "traffic": 1000,
+   "published": "2026-12-13T21:10:00+00:00",
+   "news": [
+    {
+     "title": "Fantasy Football Usage Report: Pat Bryant’s breakout provides much-needed lift for Broncos",
+     "url": "https://www.nbcsports.com/fantasy/football/news/fantasy-football-usage-report-pat-bryants-breakout-provides-much-needed-lift-for-broncos",
      "source": "NBC Sports"
     },
     {
-     "title": "Dominick Barlow leaves Sixers’ game against the Orlando Magic with an apparent knee injury",
-     "url": "https://www.inquirer.com/sixers/sixers-dominick-barlow-injury-magic-knee-back-20261212.html",
-     "source": "Inquirer.com"
-    }
-   ]
-  },
-  {
-   "topic": "giannis antetokounmpo",
-   "traffic_label": "2000+",
-   "traffic": 2000,
-   "published": "2026-12-13T04:00:00+00:00",
-   "news": [
-    {
-     "title": "Emirates NBA Cup: Jayson Tatum, Victor Wembanyama headline All-Tournament Team",
-     "url": "https://www.nba.com/news/all-tournament-team-emirates-nba-cup-2026",
-     "source": "NBA.com"
-    },
-    {
-     "title": "Wemby, Jayson Tatum, Cooper Flagg Headline NBA Cup 2026 All-Tournament Team",
-     "url": "https://bleacherreport.com/articles/25544448-wemby-jayson-tatum-cooper-flagg-headline-nba-cup-2026-all-tournament-team",
-     "source": "Bleacher Report"
-    },
-    {
-     "title": "Cooper Flagg named to All-Tournament Team for NBA Cup",
-     "url": "https://sports.yahoo.com/nba/articles/cooper-flagg-named-tournament-team-002243812.html",
-     "source": "Yahoo Sports"
-    }
-   ]
-  },
-  {
-   "topic": "ciryl gane",
-   "traffic_label": "1000+",
-   "traffic": 1000,
-   "published": "2026-12-13T04:00:00+00:00",
-   "news": []
-  },
-  {
-   "topic": "nfr round 10 results",
-   "traffic_label": "1000+",
-   "traffic": 1000,
-   "published": "2026-12-13T04:00:00+00:00",
-   "news": [
-    {
-     "title": "What’s at stake entering final round of the NFR? — DAY 9 WINNERS, PHOTOS",
-     "url": "https://www.reviewjournal.com/sports/rodeo/national-finals-rodeo/whats-at-stake-entering-final-round-of-the-nfr-day-9-winners-photos-3926046/",
-     "source": "Las Vegas Review-Journal"
-    },
-    {
-     "title": "Social media fuels another strong National Finals Rodeo in Las Vegas",
-     "url": "https://www.fox5vegas.com/2026/12/09/social-media-fuels-another-strong-national-finals-rodeo-las-vegas/",
-     "source": "FOX5 Vegas"
-    },
-    {
-     "title": "John Crimber Takes First Career Victory Lap While at 2026 NFR",
-     "url": "https://sports.yahoo.com/general/articles/john-crimber-takes-first-career-053021228.html",
-     "source": "Yahoo Sports"
-    }
-   ]
-  },
-  {
-   "topic": "giannis",
-   "traffic_label": "200+",
-   "traffic": 200,
-   "published": "2026-12-13T04:00:00+00:00",
-   "news": [
-    {
-     "title": "Giannis provides an update on his injury and executing better on switches",
-     "url": "https://www.nba.com/heat/videos/giannis-provides-an-update-on-his-injury-and-executing-better-on-switches",
-     "source": "NBA.com"
-    },
-    {
-     "title": "Knicks vs. Heat Injury Report: Giannis Antetokounmpo Available for Miami",
-     "url": "https://sports.yahoo.com/nba/articles/knicks-vs-heat-injury-report-202308495.html",
-     "source": "Yahoo Sports"
-    },
-    {
-     "title": "Larsson, Giannis & Anunoby's status ahead of Heat-Knicks: Injuries, Odds & Starters",
-     "url": "https://www.si.com/nba/heat/onsi/larsson-giannis-anunoby-s-status-ahead-of-heat-knicks-injuries-odds-starters-01m9pa40kn0q",
-     "source": "Sports Illustrated"
-    }
-   ]
-  },
-  {
-   "topic": "nikola jokic",
-   "traffic_label": "200+",
-   "traffic": 200,
-   "published": "2026-12-13T04:00:00+00:00",
-   "news": [
-    {
-     "title": "Nikola Jokic failed to back up his words in Nuggets' loss to Warriors",
-     "url": "https://sports.yahoo.com/nba/articles/nikola-jokic-failed-back-words-220002706.html",
-     "source": "Yahoo Sports"
-    },
-    {
-     "title": "Nikola Jokic Voices His Frustration After Nuggets' Loss to Warriors",
-     "url": "https://www.si.com/nba/nuggets/onsi/nikola-jokic-voices-his-frustration-after-nuggets-loss-to-warriors",
+     "title": "Week 14 Fantasy Football Start ‘Em, Sit ‘Em: Pat Bryant vs. Adonai Mitchell",
+     "url": "https://www.si.com/onsi/fantasy/start-em-sit-em/week-14-fantasy-football-start-em-sit-em-pat-bryant-vs-adonai-mitchell",
      "source": "Sports Illustrated"
     },
     {
-     "title": "‘That Core Needs to Be Split Up’ — NBA Analyst Raises Major Nuggets Concern Amid Nikola Jokić’s Struggles",
-     "url": "https://www.newsbreak.com/pro-football-sports-network-299253692/5066462279237-that-core-needs-to-be-split-up-nba-analyst-raises-major-nuggets-concern-amid-nikola-joki-s-struggles",
-     "source": "NewsBreak: Local News & Alerts"
-    }
-   ]
-  },
-  {
-   "topic": "zyon pullin",
-   "traffic_label": "1000+",
-   "traffic": 1000,
-   "published": "2026-12-13T03:50:00+00:00",
-   "news": [
-    {
-     "title": "Zyon Pullin is further exemplifying the Timberwolves' stellar depth",
-     "url": "https://dunkingwithwolves.com/zyon-pullin-is-further-exemplifying-the-timberwolves-stellar-depth",
-     "source": "Dunking with Wolves"
-    },
-    {
-     "title": "Zyon Pullin Scores 12 in Timberwolves' Loss at Kings on Thursday",
-     "url": "https://knup.com/sports/nba/player-news/performance/zyon-pullin-performance-12-10-2026-724915/",
-     "source": "knup.com"
-    },
-    {
-     "title": "Chris Finch takes the blame for Timberwolves’ 4th-quarter meltdown in Sacramento - The Athletic",
-     "url": "https://www.nytimes.com/athletic/7854340/2026/12/11/timberwolves-kings-finch-takes-blame-nba/",
+     "title": "Why Broncos WR Pat Bryant’s career-best day vs. Dolphins was easy to see coming",
+     "url": "https://www.nytimes.com/athletic/7848695/2026/12/09/pat-bryant-broncos-receiver-breakout/",
      "source": "The New York Times"
     }
    ]
   },
   {
-   "topic": "ufc orlando",
-   "traffic_label": "500+",
-   "traffic": 500,
-   "published": "2026-12-13T03:50:00+00:00",
+   "topic": "playoff picture",
+   "traffic_label": "2000+",
+   "traffic": 2000,
+   "published": "2026-12-13T21:10:00+00:00",
    "news": [
     {
-     "title": "Gregory Rodrigues vs. Caio Borralho Added to UFC 337",
-     "url": "https://sports.yahoo.com/mma/articles/gregory-rodrigues-vs-caio-borralho-004022091.html",
-     "source": "Yahoo Sports"
+     "title": "NFL Week 14 playoff picture: Clinching scenarios, standings",
+     "url": "https://www.espn.com/nfl/story/_/id/50733737/nfl-playoff-picture-2026-clinching-scenarios-week-14",
+     "source": "ESPN"
     },
     {
-     "title": "Caio Borralho Takes On Third Risky Opponent in a Row at UFC 337",
-     "url": "https://twaslnews1.twaslnews.com/9376928/",
-     "source": "شبكة تواصل الإخبارية"
+     "title": "Playoff-clinching scenarios for Week 14 of 2026 NFL season",
+     "url": "https://www.nfl.com/news/playoff-clinching-scenarios-week-14-2026-nfl-season",
+     "source": "NFL.com"
     },
     {
-     "title": "Caio Borralho vs. Gregory Rodrigues Reportedly Set for UFC 337 on Feb. 20",
-     "url": "https://mmasucka.com/news/caio-borralho-vs-gregory-rodrigues-reportedly-set-for-ufc-337-on-february-20/",
-     "source": "MMA Sucka"
+     "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 14",
+     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-14",
+     "source": "NBC Sports"
     }
    ]
   },
   {
-   "topic": "khamzat chimaev",
-   "traffic_label": "200+",
-   "traffic": 200,
-   "published": "2026-12-13T03:50:00+00:00",
-   "news": []
+   "topic": "afc standings",
+   "traffic_label": "2000+",
+   "traffic": 2000,
+   "published": "2026-12-13T21:10:00+00:00",
+   "news": [
+    {
+     "title": "NFL Playoff Picture 2026-27, Standings, Bracket Scenarios After Patriots' Loss vs. Vikings",
+     "url": "https://bleacherreport.com/articles/25543885-nfl-playoff-picture-2026-27-standings-bracket-scenarios-after-patriots-loss-vs-vikings",
+     "source": "Bleacher Report"
+    },
+    {
+     "title": "Aaron Rodgers Could Make NFL Return With AFC Contender After QB Injury News",
+     "url": "https://sports.yahoo.com/nfl/articles/aaron-rodgers-could-nfl-return-195724494.html",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "Minnesota Vikings vs. New England Patriots Live Score and Stats - December 10, 2026 Gametracker",
+     "url": "https://www.cbssports.com/nfl/gametracker/recap/NFL_20261210_MIN@NE/",
+     "source": "CBS Sports"
+    }
+   ]
+  },
+  {
+   "topic": "ethan burke",
+   "traffic_label": "500+",
+   "traffic": 500,
+   "published": "2026-12-13T21:10:00+00:00",
+   "news": [
+    {
+     "title": "News & Notes: Trey Hendrickson’s Impact ‘Transcends the Numbers’",
+     "url": "https://www.baltimoreravens.com/news/trey-hendrickson-transcends-numbers-harland-bower-strongly-backs-zion-young-ethan-burke-blossoming-jakobi-lane-shrinking-targets-todd-bowles-blitz-chaos",
+     "source": "Baltimore Ravens"
+    },
+    {
+     "title": "How Trey Hendrickson is helping Ethan Burke and Zion Young develop",
+     "url": "https://ravenswire.usatoday.com/story/sports/nfl/ravens/2026/12/11/ravens-ethan-burke-zion-young-trey-hendrickson-development/93182133007/",
+     "source": "Ravens Wire"
+    },
+    {
+     "title": "Do the Ravens Need More From Trey Hendrickson?",
+     "url": "https://www.audacy.com/1057thefan/video/do-the-ravens-need-more-from-trey-hendrickson-xc4htwm",
+     "source": "Audacy"
+    }
+   ]
+  },
+  {
+   "topic": "ladd mcconkey",
+   "traffic_label": "500+",
+   "traffic": 500,
+   "published": "2026-12-13T21:10:00+00:00",
+   "news": [
+    {
+     "title": "Fantasy football Week 14 WR preview: Ladd McConkey could be the missing piece to a championship run",
+     "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-2026-week-14-wr-preview/",
+     "source": "CBS Sports"
+    },
+    {
+     "title": "Making life hard for Ladd McConkey is task No. 1 for Raiders' defense in Week 14",
+     "url": "https://justblogbaby.com/making-life-hard-for-ladd-mcconkey-is-task-no-1-for-raiders-defense-in-week-14",
+     "source": "Just Blog Baby"
+    },
+    {
+     "title": "Ladd McConkey Player Props Week 14: Anytime TD Props and Odds vs. the Raiders",
+     "url": "https://www.bleachernation.com/picks/2026/12/11/ladd-mcconkey-player-props-week-14-anytime-td-props-and-odds-vs-the-raiders/",
+     "source": "Bleacher Nation"
+    }
+   ]
+  },
+  {
+   "topic": "detención",
+   "traffic_label": "500+",
+   "traffic": 500,
+   "published": "2026-12-13T21:10:00+00:00",
+   "news": [
+    {
+     "title": "\"Estamos secuestrados\": el llamado de auxilio de los inmigrantes detenidos en Krome",
+     "url": "https://www.univision.com/noticias/inmigracion/estamos-secuestrados-el-llamado-de-auxilio-de-los-inmigrantes-detenidos-en-krome",
+     "source": "Univision"
+    },
+    {
+     "title": "Inmigrantes cubanos detenidos en Miami acusan detenciones irregulares",
+     "url": "https://www.telemundo.com/noticias/noticias-telemundo-en-la-noche/inmigracion/video/inmigrantes-cubanos-detenidos-en-miami-acusan-detenciones-irregulares-tmvo13253851",
+     "source": "Telemundo"
+    },
+    {
+     "title": "“S.O.S”: Video muestra protesta en el centro de detención Krome",
+     "url": "https://www.telemundo51.com/noticias/local/s-o-s-video-muestra-protesta-en-el-centro-de-detencion-krome/2859739/",
+     "source": "Telemundo Miami (51)"
+    }
+   ]
   }
  ]
 }
