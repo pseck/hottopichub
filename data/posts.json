@@ -1,5 +1,100 @@
 [
  {
+  "title": "Waymo's Empty Robotaxi Miles: What the Numbers Mean",
+  "meta_description": "Reports say a large share of Waymo's miles come with no passengers aboard. Here is what 'empty miles' are, why they happen and why they matter.",
+  "summary": "Headlines say nearly half of the miles Waymo touts come from trips with nobody on board. Here is what that means, and what it does and doesn't tell us about robotaxis.",
+  "category": "Tech",
+  "sensitive": false,
+  "key_points": [
+   "Recent coverage says a large share of Waymo's total miles are driven with no passengers aboard.",
+   "Empty miles ('deadheading') are normal for any ride-hailing service, including ones with human drivers.",
+   "The share matters for cost, congestion, emissions and how safety statistics should be read.",
+   "The headlines don't settle the exact figure or its definition, so treat precise percentages with caution."
+  ],
+  "body_html": "<h2>What's happening</h2><p>A set of headlines this week has put a spotlight on a less glamorous side of robotaxi operations: the miles driven with nobody in the back seat. SFGATE reports that Waymo is increasingly driving around without passengers. Futurism frames it more bluntly, saying nearly half of the miles Waymo points to as a milestone come from trips with zero riders. Urban Milwaukee's roundup carried the same theme.</p><p>The headlines don't give us the full methodology behind the figures, so it's best not to treat any single percentage as settled. The broader point is clear, though. A big chunk of what a robotaxi fleet drives is not paid trips.</p><h2>What are 'empty miles'?</h2><p>In transportation, driving without a paying passenger is often called <strong>deadheading</strong>. For a robotaxi, it can include:</p><ul><li>Driving to pick up a rider who has just requested a car.</li><li>Repositioning toward areas where demand is expected.</li><li>Returning to a depot to charge, be cleaned or be serviced.</li><li>Testing and mapping drives in new areas.</li></ul><p>Some of these are essential to the business. A car can't pick someone up without first getting to them, and an electric fleet has to charge somewhere. Others are choices about how to position a fleet, and those are where the debate gets more interesting.</p><h2>Why it's trending now</h2><p>Companies like to cite total miles driven as proof of scale and safety. When a company says its vehicles have covered a huge distance, readers naturally picture those miles as rides with real people. Reporting that a large share was driven without passengers changes how that number reads. It doesn't make the milestone false, but it adds context that the headline number alone leaves out.</p><p>The topic also lands at a time when robotaxis are expanding in more US cities and drawing more public attention. As the service becomes part of everyday traffic, questions about its footprint on city streets naturally follow.</p><h2>This isn't unique to robotaxis</h2><p>Human-driven ride-hailing and taxis have the same issue. Drivers circle, wait and travel to pickups, and researchers who have studied ride-hail traffic have found that a meaningful share of miles are driven without a passenger. So the real question isn't whether empty miles exist. It's whether a driverless fleet has more or fewer of them than a human-driven one, and what that costs.</p><p>There are arguments both ways. A centrally managed fleet can in theory be dispatched efficiently and park itself in low-traffic areas. On the other hand, a human driver who is off the clock simply goes home, while a driverless car is always available and may keep moving. Without detailed, comparable data, it's hard to say which effect wins.</p><h2>Why it matters</h2><h3>Traffic and emissions</h3><p>Every empty mile is a mile of road use that doesn't directly serve a rider. Waymo's vehicles are electric, which reduces tailpipe emissions, but they still take up road space. If a fleet grows large, the share of empty driving becomes a congestion question for city planners.</p><h3>Economics</h3><p>Empty miles cost money in energy, wear and charging time. A lower share generally means a more efficient operation. This is one reason the ratio of paid to unpaid miles is a number investors and analysts would want to watch, even if consumers rarely see it.</p><h3>Reading safety statistics</h3><p>Safety comparisons often use crashes per million miles. If a portion of those miles have no passengers, the figure still reflects how the car behaves around other road users, so it remains relevant to pedestrians and other drivers. But it says less about risk to riders specifically. Where a car is driven (dense city streets versus depots or quiet routes) also affects how comparable the miles are to typical human driving. Good comparisons need that breakdown.</p><h2>What it means for riders and residents</h2><p>If you use a robotaxi, nothing changes in your ride today. You'll likely notice the effect indirectly: cars waiting near popular areas, or vehicles passing with no one inside. For residents in service areas, the open question is how much extra traffic a growing driverless fleet adds, and whether cities should have a say in it.</p><p>Regulators in some states already require autonomous vehicle operators to report data on their operations, which can include distinctions between miles with passengers and without. Whether that reporting becomes more detailed or more public is something to watch.</p><h2>What to watch next</h2><ul><li><strong>Clearer definitions.</strong> Does 'empty' include pickup drives, repositioning, testing or all of them?</li><li><strong>Company responses.</strong> Waymo may provide its own breakdown of paid versus unpaid miles.</li><li><strong>Regulatory data.</strong> Public filings from state agencies can offer an independent check.</li><li><strong>Comparisons with human ride-hail.</strong> The fairest test is how robotaxi empty-mile shares stack up against Uber and Lyft-style driving.</li></ul><p>Bottom line: empty miles are a built-in part of any on-demand ride service. The story is less a scandal than a reminder to ask what's inside a big headline number, and to look for the breakdown behind it.</p>",
+  "amazon_products": [],
+  "clickbank_product_id": null,
+  "clickbank_pitch": "",
+  "tags": [
+   "waymo",
+   "robotaxi",
+   "self-driving cars",
+   "autonomous vehicles",
+   "ride-hailing"
+  ],
+  "ai": true,
+  "noindex": false,
+  "slug": "waymo-s-empty-robotaxi-miles-what-the-numbers-mean",
+  "topic": "waymo empty robotaxi miles",
+  "traffic_label": "1000+",
+  "published": "2026-12-14T14:01:19+00:00",
+  "sources": [
+   {
+    "title": "Waymo is increasingly driving around with no passengers",
+    "url": "https://www.sfgate.com/tech/article/waymo-september-report-22569532.php",
+    "source": "SFGATE"
+   },
+   {
+    "title": "Nearly Half of the Miles That Waymo Brags Its Robotaxis Have Driven Come From Rides With Zero Passengers",
+    "url": "https://futurism.com/advanced-transport/half-miles-waymo-empty",
+    "source": "Futurism"
+   },
+   {
+    "title": "Urban Reads: Waymo Robotaxis Rack Up Miles With No One on Board",
+    "url": "https://urbanmilwaukee.com/2026/12/13/urban-reads-waymo-robotaxis-rack-up-miles-with-no-one-on-board/",
+    "source": "Urban Milwaukee"
+   }
+  ]
+ },
+ {
+  "title": "Elizabeth Holmes and 'You Can See Everything': What to Know",
+  "meta_description": "Elizabeth Holmes is trending again as A24's 'You Can See Everything' draws attention. Here's what the headlines say, plus a Theranos refresher.",
+  "summary": "Elizabeth Holmes is back in search results as the A24 film 'You Can See Everything' keeps generating coverage, from box office totals to awards talk and ethics debates. Here's what the headlines establish and the background behind them.",
+  "category": "Entertainment",
+  "sensitive": true,
+  "key_points": [
+   "Headlines describe an A24 documentary, 'You Can See Everything', about Elizabeth Holmes, with one report putting its global box office above $127 million.",
+   "Coverage has moved from reviews to awards chatter and questions about ethics in how the film was made and received.",
+   "Holmes was convicted of defrauding Theranos investors in 2022 and is serving a prison sentence.",
+   "Details of the film's controversies are still developing, so check the original reporting before drawing conclusions."
+  ],
+  "body_html": "<h2>What's happening</h2><p>Elizabeth Holmes, the Theranos founder, is trending again. The cause isn't a new court filing. It's a film. Three recent headlines point to the same source: an A24 documentary called <em>You Can See Everything</em>.</p><p>The Guardian is running a piece on what has happened since the film's release, listing <strong>awards, ethics and a figure named Billy \"biting back.\"</strong> A campus publication, The Corsair, ran a review titled \"Everyone is weird in 'You Can See Everything.'\" A third outlet reports that the film has crossed <strong>$127 million</strong> at the global box office.</p><p>Those are the only details the headlines establish, so here is what we can say with confidence and what we can't.</p><h2>Why it's trending now</h2><p>Several things seem to be feeding the interest at once:</p><ul><li><strong>Box office.</strong> If the $127 million figure holds, that would be an unusually large number for a documentary. It's the kind of milestone that sends people to search for the film and its subject.</li><li><strong>Awards season.</strong> The Guardian's headline mentions awards, and mid-December is when critics' groups and industry voters start making their picks.</li><li><strong>Ethics debate.</strong> The same headline mentions ethics. We don't know from the headlines what is being questioned, such as access, consent, framing or how the film treats real people, so we won't guess.</li><li><strong>A reaction from someone named Billy.</strong> The headline suggests a person in the story has pushed back publicly. Who that is and what was said isn't clear from the headline alone.</li></ul><h2>A quick refresher on Elizabeth Holmes</h2><p>For anyone arriving cold, here's the background that is well documented.</p><p>Holmes founded Theranos in 2003 after leaving Stanford. The company promised to run many lab tests from a few drops of blood taken by finger prick, using compact devices. She became a Silicon Valley celebrity, and the company drew major investors and a high-profile board.</p><p>In 2015, reporting by John Carreyrou in The Wall Street Journal questioned whether the technology worked as claimed. That reporting later became the book <em>Bad Blood</em>. Regulators and prosecutors followed, and Theranos collapsed in 2018.</p><p>In January 2022, a jury convicted Holmes on four counts related to defrauding investors. In November 2022 she was sentenced to more than 11 years in federal prison, and she began serving her sentence in 2023. Her former business partner, Ramesh \"Sunny\" Balwani, was convicted separately on fraud charges and also received a long prison term.</p><h2>Not the first screen version of the story</h2><p>Theranos has been dramatized and documented many times. Alex Gibney's HBO documentary <em>The Inventor</em> came out in 2019. The Hulu series <em>The Dropout</em>, with Amanda Seyfried as Holmes, arrived in 2022 and earned Seyfried an Emmy. Each retelling has put a slightly different emphasis on ambition, deception and the culture around startups.</p><p>That history may explain the ethics conversation around a new film. Stories about real people, especially people who are incarcerated or who have been publicly vilified, tend to raise questions about fairness, perspective and who gets to tell the story. Whether those concerns apply to <em>You Can See Everything</em>, and how, is something to read in the original coverage.</p><h2>What it means for readers</h2><p>If you're deciding whether to watch the film, a few practical tips:</p><ul><li><strong>Read more than one review.</strong> The Corsair's tongue-in-cheek headline suggests an offbeat tone, and tone can matter a lot in a documentary about a fraud case.</li><li><strong>Treat box office numbers carefully.</strong> A single outlet's global total is a data point, not a verdict. Look for figures from trade publications or the distributor.</li><li><strong>Separate the film from the case.</strong> The legal facts, including the conviction and sentence, are on the public record. A film's interpretation of motives or personality is an interpretation.</li></ul><h2>What to watch next</h2><ul><li><strong>Awards announcements.</strong> Nominations in the coming weeks will show whether the film's buzz carries into formal recognition.</li><li><strong>The ethics discussion.</strong> Watch for responses from the filmmakers and A24, and for further comment from the people who appear in or are affected by the film.</li><li><strong>Holmes herself.</strong> Any official updates about her case or sentence would come through court records or the Bureau of Prisons, not through film coverage.</li></ul><p>This story is still developing, and several details, including the film's specific controversies and the nature of the awards attention, aren't spelled out in the headlines we have. We'll update if clearer reporting emerges.</p>",
+  "amazon_products": [],
+  "clickbank_product_id": null,
+  "clickbank_pitch": "",
+  "tags": [
+   "elizabeth holmes",
+   "theranos",
+   "you can see everything",
+   "a24",
+   "documentary",
+   "box office"
+  ],
+  "ai": true,
+  "noindex": false,
+  "slug": "elizabeth-holmes-and-you-can-see-everything-what-to-know",
+  "topic": "elizabeth holmes",
+  "traffic_label": "1000+",
+  "published": "2026-12-14T14:00:55+00:00",
+  "sources": [
+   {
+    "title": "Awards, ethics and Billy biting back: what’s happened since the release of You Can See Everything?",
+    "url": "https://www.theguardian.com/film/2026/dec/10/after-you-can-see-everything-release",
+    "source": "The Guardian"
+   },
+   {
+    "title": "Everyone is weird in ‘You Can See Everything’",
+    "url": "https://www.thecorsaironline.com/corsair/2026/12/13/j4gnaro96lqk6hbvbyx4rke1c4fysf",
+    "source": "The Corsair"
+   },
+   {
+    "title": "A24 Documentary on Elizabeth Holmes Crosses $127 Million at Global Box Office",
+    "url": "https://news.jkn.co.kr/editions/english/post/1165563",
+    "source": "재경일보"
+   }
+  ]
+ },
+ {
   "title": "Eagles Standings Watch: Rough First Half vs. Colts, Injuries",
   "meta_description": "Eagles fans are checking the NFL standings after a rough first half vs. the Colts, defensive injuries and Jalen Carter's late return. Here's what matters.",
   "summary": "A bad first half against the Colts, a pile of defensive injuries and Jalen Carter's fourth-quarter return have fans checking where the Eagles stand. Here is what the headlines establish, and what to watch next.",
