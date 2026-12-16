@@ -1,103 +1,57 @@
 {
- "updated": "2026-12-16T08:31:47+00:00",
+ "updated": "2026-12-16T21:01:51+00:00",
  "items": [
   {
-   "topic": "ind vs sl",
-   "traffic_label": "2000+",
-   "traffic": 2000,
-   "published": "2026-12-16T08:10:00+00:00",
+   "topic": "quinn hughes",
+   "traffic_label": "1000+",
+   "traffic": 1000,
+   "published": "2026-12-16T20:40:00+00:00",
    "news": [
     {
-     "title": "IND vs SL 2026/27, IND vs SL 2nd ODI Match Preview - India look to restore normalcy as Sri Lanka eye milestone win",
-     "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-2nd-odi-1529236/match-preview",
-     "source": "Cricinfo"
+     "title": "Kaia Gerber Splits From Lewis Pullman, Now Seeing NHL Star Quinn Hughes",
+     "url": "https://www.tmz.com/2026/12/16/kaia-gerber-splits-with-lewis-pullman-now-dating-quinn-hughes/",
+     "source": "TMZ"
     },
     {
-     "title": "India's World Cup check arrives in the unlikeliest of circumstances",
-     "url": "https://www.cricbuzz.com/cricket-news/141269/indias-world-cup-check-arrives-in-the-unlikeliest-of-circumstances-cricbuzzcom",
-     "source": "Cricbuzz"
+     "title": "Kaia Gerber & Lewis Pullman Split, Report Suggests She’s Dating NHL’s Quinn Hughes",
+     "url": "https://www.justjared.com/2026/12/16/kaia-gerber-lewis-pullman-split-dating-nhl-quinn-hughes/",
+     "source": "Just Jared"
     },
     {
-     "title": "India seek quick fix for fragile middle order in second ODI against Sri Lanka",
-     "url": "https://www.rediff.com/cricket/report/india-vs-sri-lanka-2nd-odi-preview-can-india-fix-middle-order-woes-in-bengaluru/20261215.htm",
-     "source": "Rediff.com"
+     "title": "Kaia Gerber & Lewis Pullman Split (Report)",
+     "url": "https://extratv.com/2026/12/16/kaia-gerber-and-lewis-pullman-split-report/",
+     "source": "Extra"
     }
    ]
   },
   {
-   "topic": "cbs",
+   "topic": "palmer luckey",
    "traffic_label": "200+",
    "traffic": 200,
-   "published": "2026-12-16T08:10:00+00:00",
+   "published": "2026-12-16T20:40:00+00:00",
    "news": [
     {
-     "title": "Why Some Viewers Say They Left ‘60 Minutes’: ‘Trust, Leadership, Bias’",
-     "url": "https://www.nytimes.com/2026/12/15/business/media/cbs-60-minutes-bari-weiss-ratings.html",
-     "source": "The New York Times"
+     "title": "Palmer Luckey's $10 billion bank has trillion-dollar ambitions",
+     "url": "https://finance.yahoo.com/markets/article/palmer-luckeys-10-billion-bank-has-trillion-dollar-ambitions-113656382.html",
+     "source": "Yahoo Finance"
     },
     {
-     "title": "'60 Minutes' Ratings Dips Tied to Negative Views on CBS News Changes",
-     "url": "https://variety.com/2026/tv/news/60-minutes-ratings-declines-skydance-research-cbs-news-1236975716/",
-     "source": "Variety"
+     "title": "Luckey’s Erebor Bank Strikes Taiwan Fund Deal to Counter China",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-16/luckey-s-erebor-bank-strikes-taiwan-fund-deal-to-counter-china",
+     "source": "Bloomberg.com"
     },
     {
-     "title": "MAGA-Curious CBS Boss Hit by Bombshell Leak of Viewers’ Disgust",
-     "url": "https://www.thedailybeast.com/obsessed/maga-curious-cbs-boss-bari-weiss-hit-by-bombshell-leak-of-viewers-disgust",
-     "source": "The Daily Beast"
+     "title": "Erebor Bank and TaiwanICDF Sign Strategic Partnership to Finance and Build AI, Energy, and Security Infrastructure",
+     "url": "https://www.prnewswire.com/news-releases/erebor-bank-and-taiwanicdf-sign-strategic-partnership-to-finance-and-build-ai-energy-and-security-infrastructure-302968673.html",
+     "source": "PR Newswire"
     }
    ]
   },
   {
-   "topic": "jeep",
-   "traffic_label": "100+",
-   "traffic": 100,
-   "published": "2026-12-16T08:10:00+00:00",
-   "news": [
-    {
-     "title": "Stellantis to Pause Production at Nine North American Plants",
-     "url": "https://www.edmunds.com/car-news/stellantis-to-pause-production-across-nine-plants-2027.html",
-     "source": "Edmunds"
-    },
-    {
-     "title": "Stellantis cutting Q1 production across North America to reduce inventory",
-     "url": "https://www.autonews.com/stellantis/an-stellantis-production-downtime-1214/",
-     "source": "Automotive News"
-    },
-    {
-     "title": "Stellantis factory cuts put US turnaround efforts in focus",
-     "url": "https://www.reuters.com/business/autos-transportation/stellantis-factory-cuts-put-us-turnaround-efforts-focus-2026-12-15/",
-     "source": "Reuters"
-    }
-   ]
-  },
-  {
-   "topic": "uday saharan",
-   "traffic_label": "500+",
-   "traffic": 500,
-   "published": "2026-12-16T07:50:00+00:00",
-   "news": [
-    {
-     "title": "LSG swing Deepak Chahar bid their way at INR 4 Crore",
-     "url": "https://www.iplt20.com/videos/s-lsg-swing-deepak-chahar-bid-their-way-at-inr-4-crore-whpob3",
-     "source": "IPL"
-    },
-    {
-     "title": "LSG LIVE Squad updates, IPL Auction 2027: Lucknow Super Giants buys uncapped Uday Saharan; slots left, purse remaining",
-     "url": "https://sportstar.thehindu.com/cricket/ipl/ipl-news/lsg-live-updates-ipl-auction-2027-list-of-players-bought-slots-purse-remaining/article71820894.ece",
-     "source": "Sportstar"
-    },
-    {
-     "title": "LSG squad IPL 2027 auction: Lucknow Super Giants buy Deepak Chahar for Rs 4 crore; check full squad here",
-     "url": "https://m.economictimes.com/news/sports/cricket/lsg-squad-ipl-2027-auction-lucknow-super-giants-buy-deepak-chahar-for-rs-4-crore-check-full-squad-here/articleshow/136778615.cms",
-     "source": "The Economic Times"
-    }
-   ]
-  },
-  {
-   "topic": "nvidia ceo jensen huang",
-   "traffic_label": "5000+",
-   "traffic": 5000,
-   "published": "2026-12-16T07:40:00+00:00",
+   "topic": "jensen huang nvidia stock",
+   "traffic_label": "10000+",
+   "traffic": 10000,
+   "published": "2026-12-16T20:40:00+00:00",
    "news": [
     {
      "title": "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns",
@@ -105,129 +59,175 @@
      "source": "The New York Times"
     },
     {
-     "title": "Nvidia chief Huang admits to further foreign affairs, US media report",
-     "url": "https://www.yahoo.com/news/politics/articles/nvidia-chief-huang-admits-further-074822214.html",
-     "source": "Yahoo"
+     "title": "New York AG James Launches Probe of Nvidia and Huang Scandal",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-16/new-york-ag-james-launches-probe-of-nvidia-and-huang-scandal",
+     "source": "Bloomberg.com"
     },
     {
-     "title": "The Morning Risk Report: Capitol Hill Plans Deeper Scrutiny of Trump Administration Over Nvidia",
-     "url": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-capitol-hill-plans-deeper-scrutiny-of-trump-policies-over-nvidia-b81167c7",
-     "source": "WSJ"
+     "title": "New York Attorney General Letitia James opened probe into Nvidia | CNN Business",
+     "url": "https://www.cnn.com/2026/12/16/tech/new-york-attorney-general-is-investigating-nvidia",
+     "source": "CNN"
     }
    ]
   },
   {
-   "topic": "hugh jackman",
-   "traffic_label": "200+",
-   "traffic": 200,
-   "published": "2026-12-16T07:40:00+00:00",
+   "topic": "ben sauls",
+   "traffic_label": "2000+",
+   "traffic": 2000,
+   "published": "2026-12-16T20:40:00+00:00",
    "news": [
     {
-     "title": "Hugh Jackman Seals the Deal on the $28.75 Million Sale of His Manhattan Apartment",
-     "url": "https://www.mansionglobal.com/articles/hugh-jackman-seals-the-deal-on-the-28-75-million-sale-of-his-manhattan-apartment-8ac2f3de",
-     "source": "Mansion Global"
+     "title": "Giants sign kicker Ben Sauls to practice squad",
+     "url": "https://www.giants.com/news/giants-sign-kicker-ben-sauls-to-practice-squad-roster-move-2026-dominic-zvada-john-harbaugh",
+     "source": "Giants.com"
     },
     {
-     "title": "Hugh Jackman and ex Deborra-Lee Furness sell New York apartment for $43m",
-     "url": "https://www.realestate.com.au/news/hugh-jackman-and-ex-deborralee-furness-sell-new-york-apartment-for-43m/",
-     "source": "Real Estate"
+     "title": "Ben Sauls will kick on Sunday for the Giants, per John Harbaugh",
+     "url": "https://www.bigblueview.com/new-york-giants-news/184182/ben-sauls-will-replace-dominic-zvada-sunday",
+     "source": "Big Blue View"
     },
     {
-     "title": "Hugh Jackman's Perry Street triplex sells for $28.75M",
-     "url": "https://secretnyc.co/hugh-jackman-deborra-lee-perry-triplex/",
-     "source": "Secret NYC"
+     "title": "Giants sign K Ben Sauls to practice squad after Dominic Zvada missed another kick",
+     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-sign-k-ben-sauls-to-practice-squad-after-dominic-zvada-missed-another-kick",
+     "source": "NBC Sports"
     }
    ]
   },
   {
-   "topic": "nba trade rumors",
+   "topic": "sex pistols",
+   "traffic_label": "200+",
+   "traffic": 200,
+   "published": "2026-12-16T20:40:00+00:00",
+   "news": [
+    {
+     "title": "Sex Pistols cancel concerts last-minute as guitarist Steve Jones is hospitalized",
+     "url": "https://www.foxnews.com/entertainment/sex-pistols-cancel-concerts-last-minute-guitarist-steve-jones-hospitalized",
+     "source": "Fox News"
+    },
+    {
+     "title": "Sex Pistols cancel England shows as guitarist Steve Jones reportedly hospitalized",
+     "url": "https://www.latimes.com/entertainment-arts/story/2026-12-16/sex-pistols-guitarist-steve-jones-hospitalized-cancel-uk-shows",
+     "source": "Los Angeles Times"
+    },
+    {
+     "title": "Sex Pistols founding guitarist rushed to hospital as band cancels shows last minute",
+     "url": "https://www.kcra.com/article/sex-pistols-founding-guitarist-steve-jones/74723128",
+     "source": "KCRA"
+    }
+   ]
+  },
+  {
+   "topic": "justin reid",
    "traffic_label": "500+",
    "traffic": 500,
-   "published": "2026-12-16T07:40:00+00:00",
+   "published": "2026-12-16T20:30:00+00:00",
    "news": [
     {
-     "title": "NBA trade season preview: Key decisions and deals to watch for all 30 teams",
-     "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
-     "source": "ESPN"
+     "title": "Former Saints Safety Justin Reid Opens Up About Being Released",
+     "url": "https://heavy.com/sports/nfl/new-orleans-saints/former-saints-safety-justin-reid-opens-up-about-being-released/",
+     "source": "Heavy.com"
     },
     {
-     "title": "NBA rumors: Knicks, Nuggets ready to move while Pacers bide their time, plus what's going on in Cleveland?",
-     "url": "https://www.cbssports.com/nba/news/nba-rumors-knicks-nuggets-pacers-cavaliers/",
-     "source": "CBS Sports"
+     "title": "$31.5 Million Free Agent Eyes 49ers as Potential Landing Spot",
+     "url": "https://heavy.com/sports/nfl/san-francisco-49ers/justin-reid-free-agent-49ers/",
+     "source": "Heavy.com"
     },
     {
-     "title": "Anthony Davis, Julius Randle among 14 players to watch as NBA trade season opens",
-     "url": "https://sports.yahoo.com/nba/article/anthony-davis-julius-randle-among-14-players-to-watch-as-nba-trade-season-opens-153322790.html",
-     "source": "Yahoo Sports"
+     "title": "NFL Week 15 Preview Show with Justin Reid & Jets Demario Davis",
+     "url": "https://bvmsports.com/2026/12/15/nfl-week-15-preview-show-with-justin-reid-jets-demario-davis/",
+     "source": "BVM Sports"
     }
    ]
   },
   {
-   "topic": "anya taylor joy",
-   "traffic_label": "100+",
-   "traffic": 100,
-   "published": "2026-12-16T07:40:00+00:00",
-   "news": [
-    {
-     "title": "Zendaya and Anya Taylor-Joy Join Law Roach at FIT to Discuss ‘Anatomy of a Press Tour’ for ‘Dune: Part Three’",
-     "url": "https://wwd.com/fashion-news/fashion-features/zendaya-anya-taylor-joy-law-roach-fit-to-discuss-press-tour-dune-part-three-1239499459/",
-     "source": "WWD"
-    },
-    {
-     "title": "Law Roach on Why He Avoids Watching Zendaya’s Movies Before Press Tours, Styling Anya Taylor-Joy for ‘Dune 3’ and Fighting for That Archival McQueen Moment",
-     "url": "https://variety.com/2026/film/fashion/law-roach-zendaya-dune-3-press-looks-mcqueen-anya-taylor-joy-1236975374/",
-     "source": "Variety"
-    },
-    {
-     "title": "Extra: Zendaya and Anya Taylor-Joy make a surprise ‘Dune: Part Three’ stop at FIT",
-     "url": "https://digg.com/entertainment/n4x6y0sn",
-     "source": "Digg"
-    }
-   ]
-  },
-  {
-   "topic": "sa-w vs indw",
+   "topic": "lenore lindsey",
    "traffic_label": "200+",
    "traffic": 200,
-   "published": "2026-12-16T07:30:00+00:00",
+   "published": "2026-12-16T20:30:00+00:00",
    "news": [
     {
-     "title": "A thriller for the sake of it, as Test draw leaves women wanting more",
-     "url": "https://www.cricinfo.com/story/sa-vs-ind-women-s-test-a-thriller-for-the-sake-of-it-as-test-draw-leaves-women-wanting-more-1566762",
-     "source": "Cricinfo"
+     "title": "Give Me Some Sugah review – Taraji P Henson is irresistible in uplifting Netflix baking tale",
+     "url": "https://www.theguardian.com/culture/2026/dec/16/give-me-some-sugah-netflix-movie-review",
+     "source": "The Guardian"
     },
     {
-     "title": "Harmanpreet's historic hundred puts India in command in Gqeberha",
-     "url": "https://www.cricbuzz.com/cricket-news/141223/harmanpreets-historic-hundred-puts-india-in-command-in-gqeberha",
-     "source": "Cricbuzz"
+     "title": "New Netflix movie ‘Give Me Some Sugah’ brings incredible reunion story to the screen",
+     "url": "https://chicago.suntimes.com/movies-and-tv/2026/12/16/give-me-some-sugah-netflix-movie-lenore-lindsey-vamarr-hunter",
+     "source": "Chicago Sun-Times"
     },
     {
-     "title": "India survive late Proteas onslaught to secure draw",
-     "url": "https://theherald.co.za/sport/cricket/2026-12-12-india-survive-late-proteas-onslaught-to-secure-draw/",
-     "source": "HeraldLIVE"
+     "title": "Devon Franklin Talks True Story Behind ‘Give Me Some Sugah’",
+     "url": "https://www.today.com/video/devon-franklin-talks-true-story-behind-give-me-some-sugah-275366469690",
+     "source": "TODAY.com"
     }
    ]
   },
   {
-   "topic": "wandavision",
-   "traffic_label": "100+",
-   "traffic": 100,
-   "published": "2026-12-16T07:30:00+00:00",
+   "topic": "women's champions league",
+   "traffic_label": "200+",
+   "traffic": 200,
+   "published": "2026-12-16T20:30:00+00:00",
    "news": [
     {
-     "title": "'Avengers: Doomsday' stars debate which cast member could save the world",
-     "url": "https://www.usatoday.com/videos/entertainment/movies/2026/12/16/doomsday-cast-reveals-who-would-save-the-world-in-real-life/93257415007/",
-     "source": "USA Today"
+     "title": "Inter v Arsenal, Leuven v Chelsea and more: Women’s Champions League – live",
+     "url": "https://www.theguardian.com/football/live/2026/dec/16/inter-v-arsenal-leuven-v-chelsea-and-more-womens-champions-league-live",
+     "source": "The Guardian"
     },
     {
-     "title": "Wanda Maximoff's Return In Avengers: Doomsday Hyped By MCU Star",
-     "url": "https://screenrant.com/avengers-doomsday-wanda-maximoff-return-vanessa-kirby-reaction/",
-     "source": "ScreenRant"
+     "title": "Women's Champions League Predictions, Picks & Best Bets for Dec. 16",
+     "url": "https://www.covers.com/soccer/womens-champions-league-predictions-picks-dec-16-2026",
+     "source": "Covers.com"
     },
     {
-     "title": "Avengers: Doomsday Press Tour: Kirby's Wanda Slip and Marsden's Cyclops Comments",
-     "url": "https://aroundprague.cz/en/news/us/avengers-doomsday-press-tour-kirby-s-wanda-slip-and-marsden-s-cyclops-comments",
-     "source": "Around Prague"
+     "title": "Women's Champions League Fantasy Football: Matchday 6 tips",
+     "url": "https://www.uefa.com/womenschampionsleague/news/02ac-224dda0363c6-e8c97d03585f-1000--women-s-champions-league-fantasy-football-matchday-6-tips/",
+     "source": "UEFA.com"
+    }
+   ]
+  },
+  {
+   "topic": "sporting vs atletico cp",
+   "traffic_label": "500+",
+   "traffic": 500,
+   "published": "2026-12-16T20:20:00+00:00",
+   "news": [
+    {
+     "title": "Rômulo Mendonça narra Sporting x Atlético CP hoje no Canal UOL",
+     "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/16/romulo-mendonca-narra-sporting-x-atletico-cp-hoje-no-canal-uol.htm",
+     "source": "UOL"
+    },
+    {
+     "title": "Só dois soldados certos na revolução do onze do Sporting (fotos)",
+     "url": "https://www.abola.pt/noticias/so-dois-soldados-certos-na-revolucao-do-onze-do-sporting-fotos-2026121600135825869",
+     "source": "A Bola"
+    },
+    {
+     "title": "Ouça o relato do Sporting-Atlético na CM Rádio",
+     "url": "https://www.record.pt/multimedia/videos/amp/ouca-o-relato-do-sporting-atletico-na-cm-radio",
+     "source": "Record"
+    }
+   ]
+  },
+  {
+   "topic": "liga de campeones femenina de la uefa",
+   "traffic_label": "200+",
+   "traffic": 200,
+   "published": "2026-12-16T20:20:00+00:00",
+   "news": [
+    {
+     "title": "Las 50 mejores futbolistas de 2026: ranking de ESPN FC",
+     "url": "https://espndeportes.espn.com/futbol/nota/_/id/17639012/ranking-femenil-las-50-mejores-futbolistas-de-2026",
+     "source": "ESPN Deportes"
+    },
+    {
+     "title": "Arosa vs At Madrid de 001-CAMPEONATO DE ESPAÑA - Copa de S.M. el Rey",
+     "url": "https://futbolme.com/resultados-directo/partido/arosa-sc-club-atletico-de-madrid/1376735/enfrentamientos",
+     "source": "Futbolme"
+    },
+    {
+     "title": "Girona vs Alavés de 001-CAMPEONATO DE ESPAÑA - Copa de S.M. el Rey",
+     "url": "https://futbolme.com/resultados-directo/partido/girona-fc-deportivo-alaves/1376747/enfrentamientos",
+     "source": "Futbolme"
     }
    ]
   }
