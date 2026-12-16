@@ -1,233 +1,233 @@
 {
- "updated": "2026-12-15T13:54:48+00:00",
+ "updated": "2026-12-16T08:31:47+00:00",
  "items": [
   {
-   "topic": "kodansha",
+   "topic": "ind vs sl",
+   "traffic_label": "2000+",
+   "traffic": 2000,
+   "published": "2026-12-16T08:10:00+00:00",
+   "news": [
+    {
+     "title": "IND vs SL 2026/27, IND vs SL 2nd ODI Match Preview - India look to restore normalcy as Sri Lanka eye milestone win",
+     "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-2nd-odi-1529236/match-preview",
+     "source": "Cricinfo"
+    },
+    {
+     "title": "India's World Cup check arrives in the unlikeliest of circumstances",
+     "url": "https://www.cricbuzz.com/cricket-news/141269/indias-world-cup-check-arrives-in-the-unlikeliest-of-circumstances-cricbuzzcom",
+     "source": "Cricbuzz"
+    },
+    {
+     "title": "India seek quick fix for fragile middle order in second ODI against Sri Lanka",
+     "url": "https://www.rediff.com/cricket/report/india-vs-sri-lanka-2nd-odi-preview-can-india-fix-middle-order-woes-in-bengaluru/20261215.htm",
+     "source": "Rediff.com"
+    }
+   ]
+  },
+  {
+   "topic": "cbs",
    "traffic_label": "200+",
    "traffic": 200,
-   "published": "2026-12-15T13:40:00+00:00",
+   "published": "2026-12-16T08:10:00+00:00",
    "news": [
     {
-     "title": "Kodansha’s New Nakayoshi Shojo Manga Canceled After Just Two Chapters; Editors Apologize for Damaging Creator’s Trust",
-     "url": "https://www.toy-people.com/en/?p=117714",
-     "source": "玩具人 TOY PEOPLE"
-    },
-    {
-     "title": "Kodansha cancels “Mashiro-sensei wa Amakunai” after trust breaks down with its creator",
-     "url": "https://www.razonysaber.com/en/2026/entertainment/nakayoshi-mashiro-sensei-cancelacion-natsuzono-2026-en/",
-     "source": "www.razonysaber.com"
-    },
-    {
-     "title": "Kodansha's \"Nakayoshi\" Axes New Manga After Just Two Chapters; Creator Calls Out \"Unacceptable Handling\" and Says Readers Should Not Be Used as Shields",
-     "url": "https://www.toy-people.com/en/?p=117745",
-     "source": "玩具人 TOY PEOPLE"
-    }
-   ]
-  },
-  {
-   "topic": "economic calendar",
-   "traffic_label": "200+",
-   "traffic": 200,
-   "published": "2026-12-15T13:40:00+00:00",
-   "news": [
-    {
-     "title": "PPI data and Fed speakers headline Tuesday’s U.S. economic calendar",
-     "url": "https://www.investing.com/news/stock-market-news/ppi-data-and-fed-speakers-headline-tuesdays-us-economic-calendar-93CH-5085758",
-     "source": "Investing.com"
-    },
-    {
-     "title": "Tuesday's Economic Calendar",
-     "url": "https://seekingalpha.com/news/4682114-tuesdays-economic-calendar",
-     "source": "Seeking Alpha"
-    },
-    {
-     "title": "U.S. economic data and Fed speakers to watch this week",
-     "url": "https://www.investing.com/news/stock-market-news/us-economic-data-and-fed-speakers-to-watch-this-week-93CH-5085815",
-     "source": "Investing.com"
-    }
-   ]
-  },
-  {
-   "topic": "wholesale inflation report",
-   "traffic_label": "200+",
-   "traffic": 200,
-   "published": "2026-12-15T13:40:00+00:00",
-   "news": [
-    {
-     "title": "Week ahead: G20 talks, AI-linked earnings and Lutnick on the Hill",
-     "url": "https://www.foxbusiness.com/economy/week-ahead-g20-talks-ai-linked-earnings-lutnick-hill",
-     "source": "Fox Business"
-    },
-    {
-     "title": "Trump-Xi Dinner, Lutnick Testifies: What to Watch This Week",
-     "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026/card/trump-xi-dinner-lutnick-testifies-what-to-watch-this-week-EWCzmm888CIVnnqXqmFH",
-     "source": "WSJ"
-    },
-    {
-     "title": "Markets Await Wholesale Inflation Report",
-     "url": "https://finance.yahoo.com/economy/policy/articles/markets-await-wholesale-inflation-report-150200130.html",
-     "source": "Yahoo Finance"
-    }
-   ]
-  },
-  {
-   "topic": "bucky irving",
-   "traffic_label": "500+",
-   "traffic": 500,
-   "published": "2026-12-15T13:30:00+00:00",
-   "news": [
-    {
-     "title": "Too many carries for Bucky Irving? Not if you ask the Bucs",
-     "url": "https://www.tampabay.com/sports/bucs/2026/12/09/bucky-irving-todd-bowles-baker-mayfield-tristan-wirfs-james-wilder/",
-     "source": "Tampa Bay Times"
-    },
-    {
-     "title": "Should you start Buccaneers RBs in fantasy football in Week 14?",
-     "url": "https://www.miamiherald.com/sports/article318494475.html",
-     "source": "Miami Herald"
-    },
-    {
-     "title": "Bucky Irving Expected to Handle Heavy Workload vs. Ravens",
-     "url": "https://bvmsports.com/2026/12/13/bucky-irving-expected-to-handle-heavy-workload-vs-ravens/",
-     "source": "BVM Sports"
-    }
-   ]
-  },
-  {
-   "topic": "arresto",
-   "traffic_label": "200+",
-   "traffic": 200,
-   "published": "2026-12-15T13:30:00+00:00",
-   "news": [
-    {
-     "title": "CAMPOSAMPIERO | Stretta contro lo spaccio: arrestato giovanissimo di origine algerina",
-     "url": "https://tgpadova.telenuovo.it/cronaca/2026/12/15/camposampiero-stretta-contro-lo-spaccio-arrestato-giovanissimo-di-origine-algerina",
-     "source": "TgPadova"
-    },
-    {
-     "title": "Barra: evade dai domiciliari. Tratto in arresto un 39enne dalla Polizia di Stato.",
-     "url": "https://www.vitawebtv.it/barra-evade-dai-domiciliari-tratto-in-arresto-un-39enne-dalla-polizia-di-stato-2/",
-     "source": "Vita Web TV"
-    },
-    {
-     "title": "Napoli, evade dagli arresti domiciliari e tenta di eludere il controllo: arrestato 39enne a Barra",
-     "url": "https://www.ilgazzettinovesuviano.com/2026/12/14/napoli-evade-dagli-arresti-domiciliari-e-tenta-di-eludere-il-controllo-arrestato-39enne-a-barra/",
-     "source": "il Gazzettino vesuviano"
-    }
-   ]
-  },
-  {
-   "topic": "doug wilson",
-   "traffic_label": "200+",
-   "traffic": 200,
-   "published": "2026-12-15T13:30:00+00:00",
-   "news": [
-    {
-     "title": "“My Sin Was Saying No”: Life Under Doug Wilson’s Biblical Patriarchy",
-     "url": "https://www.newyorker.com/magazine/2026/12/21/my-sin-was-saying-no-life-under-doug-wilsons-biblical-patriarchy",
-     "source": "The New Yorker"
-    },
-    {
-     "title": "Why women left pastor Doug Wilson's denomination?",
-     "url": "https://www.npr.org/2026/12/15/nx-s1-6078271/why-women-left-pastor-doug-wilsons-denomination",
-     "source": "NPR"
-    },
-    {
-     "title": "du Mez says Atlantic article is must-read to understand Doug Wilson",
-     "url": "https://baptistnews.com/article/du-mez-says-atlantic-article-is-must-read-to-understand-doug-wilson/",
-     "source": "Baptist News Global"
-    }
-   ]
-  },
-  {
-   "topic": "ppi report",
-   "traffic_label": "1000+",
-   "traffic": 1000,
-   "published": "2026-12-15T13:20:00+00:00",
-   "news": [
-    {
-     "title": "Stocks futures rise as tech rebounds after Oracle earnings beat: Live updates",
-     "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html",
-     "source": "CNBC"
-    },
-    {
-     "title": "Is Oracle’s Good News Enough to Bolster the A.I. Rally?",
-     "url": "https://www.nytimes.com/2026/12/15/business/dealbook/oracle-ai-stocks.html",
+     "title": "Why Some Viewers Say They Left ‘60 Minutes’: ‘Trust, Leadership, Bias’",
+     "url": "https://www.nytimes.com/2026/12/15/business/media/cbs-60-minutes-bari-weiss-ratings.html",
      "source": "The New York Times"
     },
     {
-     "title": "Stock Market Today: Dow, Nasdaq Futures Rise; Oracle Earnings in Focus— Live Updates",
-     "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026",
+     "title": "'60 Minutes' Ratings Dips Tied to Negative Views on CBS News Changes",
+     "url": "https://variety.com/2026/tv/news/60-minutes-ratings-declines-skydance-research-cbs-news-1236975716/",
+     "source": "Variety"
+    },
+    {
+     "title": "MAGA-Curious CBS Boss Hit by Bombshell Leak of Viewers’ Disgust",
+     "url": "https://www.thedailybeast.com/obsessed/maga-curious-cbs-boss-bari-weiss-hit-by-bombshell-leak-of-viewers-disgust",
+     "source": "The Daily Beast"
+    }
+   ]
+  },
+  {
+   "topic": "jeep",
+   "traffic_label": "100+",
+   "traffic": 100,
+   "published": "2026-12-16T08:10:00+00:00",
+   "news": [
+    {
+     "title": "Stellantis to Pause Production at Nine North American Plants",
+     "url": "https://www.edmunds.com/car-news/stellantis-to-pause-production-across-nine-plants-2027.html",
+     "source": "Edmunds"
+    },
+    {
+     "title": "Stellantis cutting Q1 production across North America to reduce inventory",
+     "url": "https://www.autonews.com/stellantis/an-stellantis-production-downtime-1214/",
+     "source": "Automotive News"
+    },
+    {
+     "title": "Stellantis factory cuts put US turnaround efforts in focus",
+     "url": "https://www.reuters.com/business/autos-transportation/stellantis-factory-cuts-put-us-turnaround-efforts-focus-2026-12-15/",
+     "source": "Reuters"
+    }
+   ]
+  },
+  {
+   "topic": "uday saharan",
+   "traffic_label": "500+",
+   "traffic": 500,
+   "published": "2026-12-16T07:50:00+00:00",
+   "news": [
+    {
+     "title": "LSG swing Deepak Chahar bid their way at INR 4 Crore",
+     "url": "https://www.iplt20.com/videos/s-lsg-swing-deepak-chahar-bid-their-way-at-inr-4-crore-whpob3",
+     "source": "IPL"
+    },
+    {
+     "title": "LSG LIVE Squad updates, IPL Auction 2027: Lucknow Super Giants buys uncapped Uday Saharan; slots left, purse remaining",
+     "url": "https://sportstar.thehindu.com/cricket/ipl/ipl-news/lsg-live-updates-ipl-auction-2027-list-of-players-bought-slots-purse-remaining/article71820894.ece",
+     "source": "Sportstar"
+    },
+    {
+     "title": "LSG squad IPL 2027 auction: Lucknow Super Giants buy Deepak Chahar for Rs 4 crore; check full squad here",
+     "url": "https://m.economictimes.com/news/sports/cricket/lsg-squad-ipl-2027-auction-lucknow-super-giants-buy-deepak-chahar-for-rs-4-crore-check-full-squad-here/articleshow/136778615.cms",
+     "source": "The Economic Times"
+    }
+   ]
+  },
+  {
+   "topic": "nvidia ceo jensen huang",
+   "traffic_label": "5000+",
+   "traffic": 5000,
+   "published": "2026-12-16T07:40:00+00:00",
+   "news": [
+    {
+     "title": "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns",
+     "url": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
+     "source": "The New York Times"
+    },
+    {
+     "title": "Nvidia chief Huang admits to further foreign affairs, US media report",
+     "url": "https://www.yahoo.com/news/politics/articles/nvidia-chief-huang-admits-further-074822214.html",
+     "source": "Yahoo"
+    },
+    {
+     "title": "The Morning Risk Report: Capitol Hill Plans Deeper Scrutiny of Trump Administration Over Nvidia",
+     "url": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-capitol-hill-plans-deeper-scrutiny-of-trump-policies-over-nvidia-b81167c7",
      "source": "WSJ"
     }
    ]
   },
   {
-   "topic": "ppi",
-   "traffic_label": "500+",
-   "traffic": 500,
-   "published": "2026-12-15T13:20:00+00:00",
-   "news": [
-    {
-     "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
-     "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
-     "source": "CNBC"
-    },
-    {
-     "title": "Key Gauge of US Producer Prices Advances at Firm Pace",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-15/key-gauge-of-us-producer-prices-advances-at-firm-pace",
-     "source": "Bloomberg"
-    },
-    {
-     "title": "U.S. Producer Prices Are Expected to Drop 0.2% Today While Core Inflation Rises to 5.1%",
-     "url": "https://www.tipranks.com/news/u-s-producer-prices-are-expected-to-drop-0-2-today-while-core-inflation-rises-to-5-1",
-     "source": "TipRanks"
-    }
-   ]
-  },
-  {
-   "topic": "forex factory",
+   "topic": "hugh jackman",
    "traffic_label": "200+",
    "traffic": 200,
-   "published": "2026-12-15T13:20:00+00:00",
+   "published": "2026-12-16T07:40:00+00:00",
    "news": [
     {
-     "title": "UK regional labour market statistics: December 2026 ONS release - News and Statistics",
-     "url": "https://www.indexbox.io/blog/ons-publishes-regional-labour-market-statistics-for-december-2026/",
-     "source": "IndexBox"
+     "title": "Hugh Jackman Seals the Deal on the $28.75 Million Sale of His Manhattan Apartment",
+     "url": "https://www.mansionglobal.com/articles/hugh-jackman-seals-the-deal-on-the-28-75-million-sale-of-his-manhattan-apartment-8ac2f3de",
+     "source": "Mansion Global"
     },
     {
-     "title": "UK Payrolled Employment and Pay, December 2026 - News and Statistics",
-     "url": "https://www.indexbox.io/blog/uk-payrolled-employment-and-pay-december-2026-estimates/",
-     "source": "IndexBox"
+     "title": "Hugh Jackman and ex Deborra-Lee Furness sell New York apartment for $43m",
+     "url": "https://www.realestate.com.au/news/hugh-jackman-and-ex-deborralee-furness-sell-new-york-apartment-for-43m/",
+     "source": "Real Estate"
     },
     {
-     "title": "UK Labour Market Statistics and Supporting Tables | ONS - News and Statistics",
-     "url": "https://www.indexbox.io/blog/uk-labour-market-release-employment-unemployment-earnings-and-vacancies/",
-     "source": "IndexBox"
+     "title": "Hugh Jackman's Perry Street triplex sells for $28.75M",
+     "url": "https://secretnyc.co/hugh-jackman-deborra-lee-perry-triplex/",
+     "source": "Secret NYC"
     }
    ]
   },
   {
-   "topic": "jumanji cast",
-   "traffic_label": "1000+",
-   "traffic": 1000,
-   "published": "2026-12-15T13:10:00+00:00",
+   "topic": "nba trade rumors",
+   "traffic_label": "500+",
+   "traffic": 500,
+   "published": "2026-12-16T07:40:00+00:00",
    "news": [
     {
-     "title": "The Cast Of Jumanji: Open World On A Decade Of Jumanji Movies",
-     "url": "https://editorial.rottentomatoes.com/article/jumanji-open-world-big-ticket/",
-     "source": "Rotten Tomatoes"
+     "title": "NBA trade season preview: Key decisions and deals to watch for all 30 teams",
+     "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
+     "source": "ESPN"
     },
     {
-     "title": "Dwayne Johnson pays touching tribute to late Robin Williams before final Jumanji movie",
-     "url": "https://www.the-independent.com/arts-entertainment/films/news/dwayne-johnson-robin-williams-jumanji-b3100727.html",
-     "source": "The Independent"
+     "title": "NBA rumors: Knicks, Nuggets ready to move while Pacers bide their time, plus what's going on in Cleveland?",
+     "url": "https://www.cbssports.com/nba/news/nba-rumors-knicks-nuggets-pacers-cavaliers/",
+     "source": "CBS Sports"
     },
     {
-     "title": "Dwayne Johnson's Blockbuster Adventure Franchise Gets Definitive Update From Kevin Hart",
-     "url": "https://movieweb.com/kevin-hart-jumanji-open-world-dunesday-response/",
-     "source": "MovieWeb"
+     "title": "Anthony Davis, Julius Randle among 14 players to watch as NBA trade season opens",
+     "url": "https://sports.yahoo.com/nba/article/anthony-davis-julius-randle-among-14-players-to-watch-as-nba-trade-season-opens-153322790.html",
+     "source": "Yahoo Sports"
+    }
+   ]
+  },
+  {
+   "topic": "anya taylor joy",
+   "traffic_label": "100+",
+   "traffic": 100,
+   "published": "2026-12-16T07:40:00+00:00",
+   "news": [
+    {
+     "title": "Zendaya and Anya Taylor-Joy Join Law Roach at FIT to Discuss ‘Anatomy of a Press Tour’ for ‘Dune: Part Three’",
+     "url": "https://wwd.com/fashion-news/fashion-features/zendaya-anya-taylor-joy-law-roach-fit-to-discuss-press-tour-dune-part-three-1239499459/",
+     "source": "WWD"
+    },
+    {
+     "title": "Law Roach on Why He Avoids Watching Zendaya’s Movies Before Press Tours, Styling Anya Taylor-Joy for ‘Dune 3’ and Fighting for That Archival McQueen Moment",
+     "url": "https://variety.com/2026/film/fashion/law-roach-zendaya-dune-3-press-looks-mcqueen-anya-taylor-joy-1236975374/",
+     "source": "Variety"
+    },
+    {
+     "title": "Extra: Zendaya and Anya Taylor-Joy make a surprise ‘Dune: Part Three’ stop at FIT",
+     "url": "https://digg.com/entertainment/n4x6y0sn",
+     "source": "Digg"
+    }
+   ]
+  },
+  {
+   "topic": "sa-w vs indw",
+   "traffic_label": "200+",
+   "traffic": 200,
+   "published": "2026-12-16T07:30:00+00:00",
+   "news": [
+    {
+     "title": "A thriller for the sake of it, as Test draw leaves women wanting more",
+     "url": "https://www.cricinfo.com/story/sa-vs-ind-women-s-test-a-thriller-for-the-sake-of-it-as-test-draw-leaves-women-wanting-more-1566762",
+     "source": "Cricinfo"
+    },
+    {
+     "title": "Harmanpreet's historic hundred puts India in command in Gqeberha",
+     "url": "https://www.cricbuzz.com/cricket-news/141223/harmanpreets-historic-hundred-puts-india-in-command-in-gqeberha",
+     "source": "Cricbuzz"
+    },
+    {
+     "title": "India survive late Proteas onslaught to secure draw",
+     "url": "https://theherald.co.za/sport/cricket/2026-12-12-india-survive-late-proteas-onslaught-to-secure-draw/",
+     "source": "HeraldLIVE"
+    }
+   ]
+  },
+  {
+   "topic": "wandavision",
+   "traffic_label": "100+",
+   "traffic": 100,
+   "published": "2026-12-16T07:30:00+00:00",
+   "news": [
+    {
+     "title": "'Avengers: Doomsday' stars debate which cast member could save the world",
+     "url": "https://www.usatoday.com/videos/entertainment/movies/2026/12/16/doomsday-cast-reveals-who-would-save-the-world-in-real-life/93257415007/",
+     "source": "USA Today"
+    },
+    {
+     "title": "Wanda Maximoff's Return In Avengers: Doomsday Hyped By MCU Star",
+     "url": "https://screenrant.com/avengers-doomsday-wanda-maximoff-return-vanessa-kirby-reaction/",
+     "source": "ScreenRant"
+    },
+    {
+     "title": "Avengers: Doomsday Press Tour: Kirby's Wanda Slip and Marsden's Cyclops Comments",
+     "url": "https://aroundprague.cz/en/news/us/avengers-doomsday-press-tour-kirby-s-wanda-slip-and-marsden-s-cyclops-comments",
+     "source": "Around Prague"
     }
    ]
   }
