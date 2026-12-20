@@ -1,233 +1,233 @@
 {
- "updated": "2026-12-20T17:19:39+00:00",
+ "updated": "2026-12-20T21:34:48+00:00",
  "items": [
   {
-   "topic": "kc concepcion",
-   "traffic_label": "2000+",
-   "traffic": 2000,
-   "published": "2026-12-20T17:00:00+00:00",
+   "topic": "panthers nfl standings",
+   "traffic_label": "10000+",
+   "traffic": 10000,
+   "published": "2026-12-20T21:20:00+00:00",
    "news": [
     {
-     "title": "Fantasy football rankings for Week 15: Wide receiver",
-     "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50785565/nfl-fantasy-football-rankings-2026-wr-wide-receiver",
+     "title": "Week 15 Inactives vs. Cincinnati: Darren Waller out again this week",
+     "url": "https://www.panthers.com/news/week-15-inactives-vs-cincinnati-darren-waller-out-again-this-week",
+     "source": "Carolina Panthers"
+    },
+    {
+     "title": "Bucky Irving officially inactive vs. Saints",
+     "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-20/bucky-irving-officially-inactive-vs-saints",
+     "source": "NBC Sports"
+    },
+    {
+     "title": "Panthers' Damien Lewis: Cleared to face Cincinnati",
+     "url": "https://www.cbssports.com/fantasy/football/news/panthers-damien-lewis-cleared-to-face-cincinnati/",
+     "source": "CBS Sports"
+    }
+   ]
+  },
+  {
+   "topic": "playoff picture",
+   "traffic_label": "10000+",
+   "traffic": 10000,
+   "published": "2026-12-20T21:20:00+00:00",
+   "news": [
+    {
+     "title": "NFL Week 15 playoff picture: Clinching scenarios for postseason spots, divisions",
+     "url": "https://www.espn.com/nfl/story/_/id/50790629/nfl-playoff-picture-2026-clinching-scenarios-week-15",
      "source": "ESPN"
     },
     {
-     "title": "NFL Week 15 Live Fantasy Football Start 'Em Sit 'Em Lineup Advice and Latest Injury Updates",
-     "url": "https://bleacherreport.com/liveblogs/25547083-nfl-week-15-live-fantasy-football-start-em-sit-em-lineup-advice-and-latest-injury-updates",
+     "title": "NFL playoff picture, NFL standings updates in Week 15",
+     "url": "https://sports.yahoo.com/nfl/articles/nfl-playoff-picture-nfl-standings-203034069.html",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "NFL Playoff Scenarios 2026-27, AFC, NFC Bracket Picture and Pre-Week 15 Odds",
+     "url": "https://bleacherreport.com/articles/25546718-nfl-playoff-scenarios-2026-27-afc-nfc-bracket-picture-and-pre-week-15-odds",
      "source": "Bleacher Report"
+    }
+   ]
+  },
+  {
+   "topic": "aaron rodgers",
+   "traffic_label": "2000+",
+   "traffic": 2000,
+   "published": "2026-12-20T21:20:00+00:00",
+   "news": [
+    {
+     "title": "‘You can’t pick and choose when off-the-field stuff matters’: Jemele Hill says Aaron Rodgers should face Hall of Fame scrutiny",
+     "url": "https://sports.yahoo.com/nfl/articles/t-pick-choose-off-field-173909378.html",
+     "source": "Yahoo Sports"
     },
     {
-     "title": "NFL Week 15 fantasy sleepers: RB Justice Hill, WR Konata Mumpfield have sneaky upside in playoffs",
-     "url": "https://www.nfl.com/news/nfl-week-15-fantasy-sleepers-rb-justice-hill-wr-konata-mumpfield-have-sneaky-upside-in-playoffs",
+     "title": "Jemele Hill calls out the double standard surrounding Aaron Rodgers, and then compares his treatment to Terrell Owens",
+     "url": "https://www.operationsports.com/jemele-hill-calls-out-the-double-standard-surrounding-aaron-rodgers-and-then-compares-his-treatment-to-terrell-owens/",
+     "source": "Operation Sports"
+    },
+    {
+     "title": "'Man's Last 5-7 Years Been Brutal': Aaron Rodgers Supporters Come For Jemele Hill For Comparing His First-Ballot Hall of Fame Case To Terrell Owens'",
+     "url": "https://theshadowleague.com/jemele-hill-says-aaron-rodgers-hall-of-fame-should-be-scrutinized-like-terrell-owens/",
+     "source": "The Shadow League"
+    }
+   ]
+  },
+  {
+   "topic": "mason taylor",
+   "traffic_label": "2000+",
+   "traffic": 2000,
+   "published": "2026-12-20T21:20:00+00:00",
+   "news": [
+    {
+     "title": "Bauer Sharp or Xavier Worthy: Who Should I Start in Week 15? Fantasy Football",
+     "url": "https://www.rotoballer.com/who-should-i-start-fantasy-football-weekly-matchups?nfl=ppr-bauer-sharp-xavier-worthy",
+     "source": "RotoBaller"
+    },
+    {
+     "title": "Juwan Johnson Week 15 Outlook - Saints at Buccaneers",
+     "url": "https://www.fantasypros.com/nfl/notes/521305/juwan-johnson-2026-week-15-outlook.php",
+     "source": "FantasyPros"
+    },
+    {
+     "title": "Bauer Sharp or Greg Dulcich: Who Should I Start in Week 15? Fantasy Football",
+     "url": "https://www.rotoballer.com/who-should-i-start-fantasy-football-weekly-matchups?nfl=ppr-bauer-sharp-greg-dulcich",
+     "source": "RotoBaller"
+    }
+   ]
+  },
+  {
+   "topic": "blake corum",
+   "traffic_label": "500+",
+   "traffic": 500,
+   "published": "2026-12-20T21:20:00+00:00",
+   "news": [
+    {
+     "title": "Blake Corum leads all RBs in 2 key stats during historically efficient year",
+     "url": "https://theramswire.usatoday.com/story/sports/nfl/rams/2026/12/16/rams-blake-corum-rushing-stats-lead-nfl/93260718007/",
+     "source": "Rams Wire"
+    },
+    {
+     "title": "5 Interesting Stats from Rams' Week 14 loss at 49ers: Blake Corum surpasses 1,000 scrimmage yards, plus notes on defense and Brandon McManus",
+     "url": "https://www.therams.com/news/5-interesting-stats-from-rams-week-14-2026-loss-at-49ers-blake-corum-surpasses-1000-scrimmage-yards-plus-notes-on-defense-and-brandon-mcmanus",
+     "source": "Rams"
+    },
+    {
+     "title": "Rams' run game can get back in a groove against the Cowboys",
+     "url": "https://ramblinfan.com/rams-run-game-get-back-groove-cowboys",
+     "source": "Ramblin' Fan"
+    }
+   ]
+  },
+  {
+   "topic": "bipartisan healthcare bill",
+   "traffic_label": "200+",
+   "traffic": 200,
+   "published": "2026-12-20T21:20:00+00:00",
+   "news": [
+    {
+     "title": "Bipartisan health bill passes in the 11th hour",
+     "url": "https://www.politico.com/news/2026/12/20/bipartisan-health-bill-doctors-pbms-biosimilars-01222187",
+     "source": "Politico"
+    },
+    {
+     "title": "Senate passes bipartisan health care package",
+     "url": "https://thehill.com/policy/healthcare/6282542-senate-passes-bipartisan-health-act/",
+     "source": "The Hill"
+    },
+    {
+     "title": "Senate Passes Healthcare Package to Expand Access to Care, Support Rural Hospitals",
+     "url": "https://www.cramer.senate.gov/news/press-releases/senate-passes-healthcare-package-to-expand-access-to-care-support-rural-hospitals",
+     "source": "Senator Kevin Cramer of North Dakota (.gov)"
+    }
+   ]
+  },
+  {
+   "topic": "cameron johnson",
+   "traffic_label": "2000+",
+   "traffic": 2000,
+   "published": "2026-12-20T21:10:00+00:00",
+   "news": [
+    {
+     "title": "Nuggets' Cameron Johnson: Scores 14 points in defeat",
+     "url": "https://www.cbssports.com/fantasy/basketball/news/nuggets-cameron-johnson-scores-14-points-in-defeat/",
+     "source": "CBS Sports"
+    },
+    {
+     "title": "Cameron Johnson Scores 17 in Nuggets' Loss vs Lakers on Saturday",
+     "url": "https://knup.com/sports/nba/player-news/performance/cameron-johnson-performance-12-19-2026-731904/",
+     "source": "knup.com"
+    },
+    {
+     "title": "Cameron Johnson News: Scores 14 points in defeat",
+     "url": "https://www.rotowire.com/basketball/headlines/cameron-johnson-news-scores-14-points-in-defeat-544598",
+     "source": "RotoWire"
+    }
+   ]
+  },
+  {
+   "topic": "jacoby brissett",
+   "traffic_label": "5000+",
+   "traffic": 5000,
+   "published": "2026-12-20T21:10:00+00:00",
+   "news": [
+    {
+     "title": "Pittsburgh Steelers linebacker T.J. Watt grabs his third sack of the game",
+     "url": "https://www.nfl.com/videos/t-j-watt-grabs-his-third-sack-of-the-game",
      "source": "NFL.com"
+    },
+    {
+     "title": "T.J. Watt Keeps Climbing NFL Record Books",
+     "url": "https://sports.yahoo.com/nfl/articles/t-j-watt-keeps-climbing-204526904.html",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "Peyton Manning shares how Jaguars can stop T.J. Watt ahead of Steelers clash",
+     "url": "https://www.hitc.com/peyton-manning-shares-how-jaguars-can-stop-t-j-watt-ahead-of-steelers-clash/",
+     "source": "HITC"
     }
    ]
   },
   {
-   "topic": "piero hincapié",
-   "traffic_label": "200+",
-   "traffic": 200,
-   "published": "2026-12-20T17:00:00+00:00",
+   "topic": "lamar jackson",
+   "traffic_label": "2000+",
+   "traffic": 2000,
+   "published": "2026-12-20T21:10:00+00:00",
    "news": [
     {
-     "title": "Las posibles alineaciones titulares del partido entre el Arsenal y el Manchester United",
-     "url": "https://www.si.com/es-us/las-posibles-alineaciones-titulares-del-partido-entre-el-arsenal-y-el-manchester-united-20-12-2026",
-     "source": "Sports Illustrated"
+     "title": "Lamar Jackson Gained Contract Leverage Without Playing a Down",
+     "url": "https://sports.yahoo.com/general/videos/lamar-jackson-gained-contract-leverage-155735974.html",
+     "source": "Yahoo Sports"
     },
     {
-     "title": "Arsenal vs. Man United: pronóstico y mejor apuesta",
-     "url": "https://dknetwork.draftkings.com/es/arsenal-vs-man-united-pronostico-apuesta/",
-     "source": "DraftKings Network"
+     "title": "Ravens not ruling QB Lamar Jackson out despite long playoff odds",
+     "url": "https://www.espn.com/nfl/story/_/id/50783520/ravens-not-ruling-qb-jackson-long-postseason-odds",
+     "source": "ESPN"
     },
     {
-     "title": "«¡Es una locura ahora mismo!»: Odegaard avisa al Arsenal de la calidad del Manchester United y Pochettino anuncia sus decisiones sobre Rashford y Cunha",
-     "url": "https://es-us.noticias.yahoo.com/deportes/locura-odegaard-avisa-arsenal-calidad-161551020.html",
-     "source": "Yahoo"
+     "title": "Jesse Minter Doesn’t Rule Out a Possible Return for Injured Lamar Jackson | News & Notes",
+     "url": "https://www.baltimoreravens.com/news/jesse-minter-lamar-jackson-return-not-ruled-out-zay-flowers-fumbles-kyle-hamilton-blitz-containment-ravens-buccaneers",
+     "source": "Baltimore Ravens"
     }
    ]
   },
   {
-   "topic": "getafe - levante",
-   "traffic_label": "200+",
-   "traffic": 200,
-   "published": "2026-12-20T17:00:00+00:00",
+   "topic": "lightning vs red wings",
+   "traffic_label": "1000+",
+   "traffic": 1000,
+   "published": "2026-12-20T21:10:00+00:00",
    "news": [
     {
-     "title": "Calatrava y Rosón para paliar las bajas en el centro del campo",
-     "url": "https://as.com/futbol/primera/calatrava-y-roson-para-paliar-las-bajas-en-el-centro-del-campo-f202612-n/",
-     "source": "Diario AS"
-    },
-    {
-     "title": "Alineaciones de Getafe y Levante por la LaLiga: formaciones probables",
-     "url": "https://bolavip.com/pe/futbol-europeo/alineaciones-de-getafe-y-levante-por-la-laliga-formaciones-probables",
-     "source": "Bolavip Perú"
-    },
-    {
-     "title": "El Levante quiere 'comerse los turrones' fuera del descenso",
-     "url": "https://plazadeportiva.valenciaplaza.com/plazadeportiva/levanteud/el-levante-quiere-comerse-los-turrones-fuera-del-descenso",
-     "source": "Plaza Deportiva"
-    }
-   ]
-  },
-  {
-   "topic": "getafe vs levante",
-   "traffic_label": "200+",
-   "traffic": 200,
-   "published": "2026-12-20T17:00:00+00:00",
-   "news": [
-    {
-     "title": "Getafe vs Levante Prediction, Betting Tips, Lineups & Odds | 20 Dec 2026",
-     "url": "https://www.sportsgambler.com/betting-tips/football/getafe-vs-levante-prediction-lineups-odds-2026-12-20/",
+     "title": "Tampa Bay Lightning vs Detroit Red Wings Prediction, Picks & Odds | 20 Dec 2026",
+     "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/tampa-bay-lightning-vs-detroit-red-wings-prediction-odds-2026-12-20/",
      "source": "Sportsgambler"
     },
     {
-     "title": "Preview: Getafe vs Levante - prediction, team news, lineups",
-     "url": "https://www.sportsmole.co.uk/football/levante/preview/getafe-vs-levante-prediction-team-news-lineups_611448.html",
-     "source": "Sports Mole"
+     "title": "PREVIEW: Red Wings back at Little Caesars Arena, host Lightning for Kids Day on Sunday",
+     "url": "https://www.nhl.com/redwings/news/preview-red-wings-back-at-little-caesars-arena-host-lightning-for-kids-day-on-sunday",
+     "source": "NHL.com"
     },
     {
-     "title": "Getafe-Levante, Sunday in LaLiga: Getafe arrive with seven absences",
-     "url": "https://www.tufutbolero.com/en/news/getafe-levante-sunday-in-laliga-getafe-arrive-with-seven-1116a2",
-     "source": "Tu Futbolero"
-    }
-   ]
-  },
-  {
-   "topic": "charissa thompson",
-   "traffic_label": "500+",
-   "traffic": 500,
-   "published": "2026-12-20T16:50:00+00:00",
-   "news": [
-    {
-     "title": "Charissa Thompson Admits She’s Still Embarrassed About Using This NSFW Word on Live Broadcast",
-     "url": "https://sports.yahoo.com/nfl/articles/charissa-thompson-admits-she-still-183015033.html",
+     "title": "Lightning’s Offensive Revival Faces a Test as Tampa Bay’s Stars Return Against Detroit",
+     "url": "https://sports.yahoo.com/nhl/articles/lightning-offensive-revival-faces-test-191709788.html",
      "source": "Yahoo Sports"
-    },
-    {
-     "title": "Charissa Thompson Reveals Her Embarrassing On-Air Slip That Turned Things R-Rated Real Quick [VIDEO]",
-     "url": "https://www.newsbreak.com/total-pro-sports-313944020/5080592013129-charissa-thompson-reveals-her-embarrassing-on-air-slip-that-turned-things-r-rated-real-quick-video",
-     "source": "NewsBreak: Local News & Alerts"
-    },
-    {
-     "title": "“I Was Trying to Correct Myself”: FOX’s Charissa Thompson & Erin Andrews Recall Embarrassing On-Air Sideline Blunders",
-     "url": "https://www.essentiallysports.com/nfl-active-news-i-was-trying-to-correct-myself-foxs-charissa-thompson-erin-andrews-recall-embarrassing-on-air-sideline-blunders/",
-     "source": "EssentiallySports"
-    }
-   ]
-  },
-  {
-   "topic": "saints vs buccaneers",
-   "traffic_label": "2000+",
-   "traffic": 2000,
-   "published": "2026-12-20T16:40:00+00:00",
-   "news": [
-    {
-     "title": "Saints vs. Buccaneers: Score, live updates from NFC South contest in Tampa",
-     "url": "https://www.nola.com/sports/saints/saints-buccaneers-score/article_74b5f2c3-754e-43b9-933e-c8e4f03fd40e.html",
-     "source": "NOLA.com"
-    },
-    {
-     "title": "Saints vs Buccaneers Predictions, Odds, Picks: NFL Week 15 Preview",
-     "url": "https://www.actionnetwork.com/nfl/new-orleans-saints-vs-tampa-bay-buccaneers-prediction-pick-odds-nfl-week-15-december-20",
-     "source": "Action Network"
-    },
-    {
-     "title": "Our Buccaneers vs. Saints Score Predictions Are In",
-     "url": "https://sports.yahoo.com/nfl/articles/buccaneers-vs-saints-score-predictions-120005559.html",
-     "source": "Yahoo Sports"
-    }
-   ]
-  },
-  {
-   "topic": "alavés - elche c. f.",
-   "traffic_label": "1000+",
-   "traffic": 1000,
-   "published": "2026-12-20T16:40:00+00:00",
-   "news": [
-    {
-     "title": "El Elche CF quiere atragantarse con el turrón y no con el descenso",
-     "url": "https://alicanteplaza.es/alicanteplaza/deportesalicante/el-elche-cf-quiere-atragantarse-con-el-turron-y-no-con-el-descenso",
-     "source": "Alicante Plaza"
-    },
-    {
-     "title": "El Alavés persigue corroborar su racha ante el Elche",
-     "url": "https://www.noticiasdealava.eus/alaves/2026/12/20/alaves-elche-laliga-previa-11874168.html",
-     "source": "Diario de Noticias de Álava"
-    },
-    {
-     "title": "Sánchez Flores hace un «llamamiento» para llenar Mendizorroza",
-     "url": "https://www.elcorreo.com/alaves/alaves-sanchez-flores-llamamiento-llenar-mendizorroza-20261220202110-nt.html",
-     "source": "El Correo"
-    }
-   ]
-  },
-  {
-   "topic": "yellowstone star r-rated thriller streaming",
-   "traffic_label": "500+",
-   "traffic": 500,
-   "published": "2026-12-20T16:40:00+00:00",
-   "news": [
-    {
-     "title": "‘Yellowstone’ Star’s Very R-Rated Thriller Is Officially a Streaming Hit",
-     "url": "https://collider.com/denzel-washington-flight-streaming-hit-paramount-plus-december-2026/",
-     "source": "Collider"
-    },
-    {
-     "title": "Will There Be a Tulsa King Season 5? All About the Next Installment of the Sylvester Stallone Show",
-     "url": "https://people.com/tulsa-king-season-5-everything-to-know-12390622",
-     "source": "People.com"
-    },
-    {
-     "title": "Taylor Sheridan's 4-Part Thriller Is Officially a 7-Week Streaming Smash Hit with 439 Million Minutes",
-     "url": "https://www.yahoo.com/entertainment/tv/articles/taylor-sheridans-4-part-thriller-221026472.html",
-     "source": "Yahoo"
-    }
-   ]
-  },
-  {
-   "topic": "airline ceases operations cancels flights",
-   "traffic_label": "200+",
-   "traffic": 200,
-   "published": "2026-12-20T16:40:00+00:00",
-   "news": [
-    {
-     "title": "Major international airline ends flights after nearly 40 years",
-     "url": "https://www.newsnationnow.com/travel/asiana-airlines-korean-air-ends-flights-shutdown-international/",
-     "source": "NewsNation"
-    },
-    {
-     "title": "38-year-old budget airline shuts down forever, cancels all flights",
-     "url": "https://www.thestreet.com/travel/38-year-old-budget-airline-shuts-down-forever-cancels-all-flights",
-     "source": "TheStreet"
-    },
-    {
-     "title": "'Please don't forget Asiana': Stars, former flight attendant mourn airline's farewell",
-     "url": "https://www.koreatimes.co.kr/entertainment/20261219/please-dont-forget-asiana-stars-former-flight-attendant-mourn-airlines-farewell",
-     "source": "The Korea Times"
-    }
-   ]
-  },
-  {
-   "topic": "supercopa de arabia saudita",
-   "traffic_label": "200+",
-   "traffic": 200,
-   "published": "2026-12-20T16:40:00+00:00",
-   "news": [
-    {
-     "title": "Deliciosa asistencia de Cristiano Ronaldo a Sadio Mané en Al Nassr contra Al Kholood",
-     "url": "https://es-us.noticias.yahoo.com/deportes/deliciosa-asistencia-cristiano-ronaldo-sadio-164500775.html",
-     "source": "Yahoo"
-    },
-    {
-     "title": "Buckingham: Al-Kholood no teme enfrentar a Al Nass… | Yalla Shoot",
-     "url": "https://www.ysscores.com/es/news/14127784/buckingham-al-kholood-no-teme-enfrentar-a-al-nassr",
-     "source": "YSscores"
-    },
-    {
-     "title": "¿Llega el 992? Cristiano busca otro gol y su primera Supercopa saudí",
-     "url": "https://onefootball.com/es/noticias/llega-el-992-cristiano-busca-otro-gol-y-su-primera-supercopa-saudi-43995357",
-     "source": "OneFootball"
     }
    ]
   }
