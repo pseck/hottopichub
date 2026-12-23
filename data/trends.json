@@ -1,103 +1,195 @@
 {
- "updated": "2026-12-23T13:45:04+00:00",
+ "updated": "2026-12-23T22:54:26+00:00",
  "items": [
   {
-   "topic": "pce report",
-   "traffic_label": "2000+",
-   "traffic": 2000,
-   "published": "2026-12-23T13:20:00+00:00",
+   "topic": "northern lights forecast wednesday",
+   "traffic_label": "200+",
+   "traffic": 200,
+   "published": "2026-12-23T22:40:00+00:00",
    "news": [
     {
-     "title": "Stock futures rise as release of Fed’s preferred inflation gauge looms: Live updates",
+     "title": "Northern Lights Forecast: Here’s Where Aurora Could Be Visible Wednesday Night",
+     "url": "https://www.forbes.com/sites/zacharyfolk/2026/12/23/northern-lights-forecast-heres-where-aurora-could-be-visible-wednesday-night/",
+     "source": "Forbes"
+    },
+    {
+     "title": "G1 Watch for 20-21 December UTC-Days",
+     "url": "http://www.spaceweather.gov/news/g1-watch-20-21-december-utc-days",
+     "source": "NOAA Space Weather Prediction Center (.gov)"
+    },
+    {
+     "title": "Will we ever be able to accurately predict the northern lights?",
+     "url": "https://www.space.com/stargazing/auroras/will-we-ever-be-able-to-accurately-predict-the-northern-lights",
+     "source": "Space"
+    }
+   ]
+  },
+  {
+   "topic": "davante adams",
+   "traffic_label": "500+",
+   "traffic": 500,
+   "published": "2026-12-23T22:30:00+00:00",
+   "news": [
+    {
+     "title": "Davante Adams (hamstring) limited Tuesday",
+     "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-22/davante-adams-hamstring-limited-tuesday",
+     "source": "NBC Sports"
+    },
+    {
+     "title": "Rams' Davante Adams: Another limited practice on tap",
+     "url": "https://www.cbssports.com/fantasy/football/news/rams-davante-adams-another-limited-practice-on-tap/",
+     "source": "CBS Sports"
+    },
+    {
+     "title": "NFL news roundup: Rams to open Davante Adams' practice window; Carson Beck to start Week 16",
+     "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-monday-dec-21",
+     "source": "NFL.com"
+    }
+   ]
+  },
+  {
+   "topic": "ewan mcgregor",
+   "traffic_label": "200+",
+   "traffic": 200,
+   "published": "2026-12-23T22:30:00+00:00",
+   "news": [
+    {
+     "title": "Ewan McGregor and celebrity friends serve up Christmas lunch to kids in Glasgow",
+     "url": "https://www.scotsman.com/news/ewan-mcgregor-and-celebrity-friends-serve-up-christmas-lunch-to-kids-in-glasgow-9524851",
+     "source": "The Scotsman"
+    },
+    {
+     "title": "Ewan McGregor among stars serving Christmas Dinner for youth charity",
+     "url": "https://www.standard.co.uk/showbiz/celebrity-news/ewan-mcgregor-g20-robert-carlyle-scottish-guy-b1310058.html",
+     "source": "London Evening Standard"
+    },
+    {
+     "title": "McGregor and Carlyle Serve Christmas Dinner in Glasgow",
+     "url": "https://cwibc.co.id/en/actors-serve-glasgow-christmas-dinner",
+     "source": "cwibc.co.id"
+    }
+   ]
+  },
+  {
+   "topic": "taylor sheridan landman season 3",
+   "traffic_label": "200+",
+   "traffic": 200,
+   "published": "2026-12-23T22:30:00+00:00",
+   "news": [
+    {
+     "title": "‘Landman’ Season 3 Officially Confirms Changes to Its Star-Studded Cast",
+     "url": "https://www.imdb.com/news/ni66163999/?ref_=nmnw_art_perm",
+     "source": "IMDb"
+    },
+    {
+     "title": "Billy Bob Thornton Officially Reunites With Ali Larter in New Look at Taylor Sheridan’s ‘Landman’ Season 3",
+     "url": "https://collider.com/taylor-sheridan-landman-season-3-new-look-release-date-early-2027/",
+     "source": "Collider"
+    },
+    {
+     "title": "Taylor Sheridan’s Landman Season 3 Release Month Reportedly Confirmed",
+     "url": "https://screenrant.com/taylor-sheridan-landman-season-3-release-month-confirmed-report/",
+     "source": "ScreenRant"
+    }
+   ]
+  },
+  {
+   "topic": "liberty football",
+   "traffic_label": "500+",
+   "traffic": 500,
+   "published": "2026-12-23T22:20:00+00:00",
+   "news": [
+    {
+     "title": "New Mexico, Liberty will play at facility smaller than (nearly) every college football stadium",
+     "url": "https://www.usatoday.com/story/sports/ncaaf/2026/12/23/frisco-bowl-location-new-mexico-liberty-football-ford-center-at-the-star/93353585007/",
+     "source": "USA Today"
+    },
+    {
+     "title": "Liberty vs. New Mexico Prediction, Odds and Key Players for College Football Frisco Bowl",
+     "url": "https://www.si.com/betting/liberty-vs-new-mexico-prediction-odds-and-key-players-for-college-football-frisco-bowl-2026",
+     "source": "Sports Illustrated"
+    },
+    {
+     "title": "Liberty vs New Mexico Predictions, Picks, Odds: Best Bets for Flames-Lobos",
+     "url": "https://www.actionnetwork.com/ncaaf/liberty-flames-vs-new-mexico-lobos-prediction-pick-odds-frisco-bowl-wednesday-december-23",
+     "source": "Action Network"
+    }
+   ]
+  },
+  {
+   "topic": "butler basketball",
+   "traffic_label": "200+",
+   "traffic": 200,
+   "published": "2026-12-23T22:20:00+00:00",
+   "news": [
+    {
+     "title": "Marquette vs Butler Prediction, Picks & Odds | 23 Dec 2026",
+     "url": "https://www.sportsgambler.com/betting-tips/basketball/marquette-golden-eagles-vs-butler-bulldogs-prediction-odds-2026-12-23/",
+     "source": "Sportsgambler"
+    },
+    {
+     "title": "Marquette Men’s Basketball Big East Preview Primer: at Butler",
+     "url": "https://www.anonymouseagle.com/marquette-mens-basketball/41742/golden-eagles-big-east-game-preview-butler-bulldogs-jackson-djulovic-jones",
+     "source": "Anonymous Eagle"
+    },
+    {
+     "title": "BIG EAST GAME THREAD: Marquette at Butler",
+     "url": "https://sports.yahoo.com/mens-college-basketball/articles/big-east-game-thread-marquette-170000667.html",
+     "source": "Yahoo Sports"
+    }
+   ]
+  },
+  {
+   "topic": "ratcliffe confronts pulte mar-a-lago",
+   "traffic_label": "1000+",
+   "traffic": 1000,
+   "published": "2026-12-23T22:10:00+00:00",
+   "news": [
+    {
+     "title": "How a small Mar-a-Lago gathering erupted into a clash between Trump officials: ‘I will destroy you’",
+     "url": "https://www.politico.com/news/2026/12/23/ratcliffe-pulte-security-clearance-01226654",
+     "source": "Politico"
+    },
+    {
+     "title": "CIA Chief Reportedly Erupts at Fellow Trump Official in Fiery Mar-a-Lago Clash: ‘I Will Destroy You’",
+     "url": "https://www.yahoo.com/news/politics/articles/cia-chief-reportedly-erupts-fellow-214723367.html",
+     "source": "Yahoo"
+    },
+    {
+     "title": "CIA director said to confront Pulte, threatens to 'destroy' him",
+     "url": "https://breakingthenews.net/Article/CIA-director-said-to-confront-Pulte-threatens-to-'destroy'-him/67834617",
+     "source": "Breakingthenews.net"
+    }
+   ]
+  },
+  {
+   "topic": "nasdaq composite",
+   "traffic_label": "1000+",
+   "traffic": 1000,
+   "published": "2026-12-23T22:10:00+00:00",
+   "news": [
+    {
+     "title": "Dow closes above 50,000 as year-end rally gains steam, U.S.-China trade truce extended",
      "url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html",
      "source": "CNBC"
     },
     {
-     "title": "Stock market today: Dow, S&P 500, Nasdaq rise ahead of PCE inflation data",
+     "title": "U.S. Stocks Rise as AI Optimism Returns",
+     "url": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-as-ai-optimism-returns-ab1765dd",
+     "source": "WSJ"
+    },
+    {
+     "title": "Stock market today: Dow, S&P 500, Nasdaq gain as tech rebounds, Anthropic stock surges",
      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
      "source": "Yahoo Finance"
-    },
-    {
-     "title": "Stock Futures Largely Steady Ahead of U.S. Inflation Data",
-     "url": "https://www.wsj.com/finance/stocks/stock-futures-largely-steady-ahead-of-u-s-inflation-data-4beba572",
-     "source": "WSJ"
     }
    ]
   },
   {
-   "topic": "2027 prime-time tv lineup changes",
-   "traffic_label": "2000+",
-   "traffic": 2000,
-   "published": "2026-12-23T13:10:00+00:00",
-   "news": [
-    {
-     "title": "NBC, CBS and ABC Announce Major Prime-Time Changes for 2027",
-     "url": "https://www.newsweek.com/entertainment/nbc-cbs-and-abc-announce-major-prime-time-changes-for-2027-12858500",
-     "source": "Newsweek"
-    },
-    {
-     "title": "8 new network TV dramas to watch for in 2027",
-     "url": "https://ew.com/new-network-dramas-2027-12390650",
-     "source": "Entertainment Weekly"
-    },
-    {
-     "title": "TV Talk: ‘Rookie’ heads north, ‘Baywatch’ revived, ‘Rockford’ rides again",
-     "url": "https://triblive.com/aande/movies-tv/tv-talk-rookie-heads-north-baywatch-revived-rockford-rides-again/",
-     "source": "TribLIVE.com"
-    }
-   ]
-  },
-  {
-   "topic": "furious",
-   "traffic_label": "200+",
-   "traffic": 200,
-   "published": "2026-12-23T13:10:00+00:00",
-   "news": [
-    {
-     "title": "‘Full marks from me!’ It’s your top TV of 2026",
-     "url": "https://www.theguardian.com/tv-and-radio/2026/dec/22/full-marks-from-me-its-your-top-tv-of-2026",
-     "source": "The Guardian"
-    },
-    {
-     "title": "The 10 Best TV Shows of 2026",
-     "url": "https://www.esquire.com/entertainment/tv/a74732358/best-tv-2026/",
-     "source": "Esquire"
-    },
-    {
-     "title": "My list of Best TV/Streaming series in 2026",
-     "url": "https://ericdeggans.substack.com/p/my-list-of-best-tvstreaming-series",
-     "source": "Substack"
-    }
-   ]
-  },
-  {
-   "topic": "monique worrell",
-   "traffic_label": "200+",
-   "traffic": 200,
-   "published": "2026-12-23T13:10:00+00:00",
-   "news": [
-    {
-     "title": "Gov. DeSantis suspends Monique Worrell as Orange-Osceola state attorney for 2nd time",
-     "url": "https://www.wesh.com/article/orange-osceola-state-attorney-monique-worrell-suspended/74759183",
-     "source": "WESH"
-    },
-    {
-     "title": "Ron DeSantis Suspends Elected Prosecutor in Orlando for a Second Time",
-     "url": "https://www.nytimes.com/2026/12/21/us/ron-desantis-orlando-prosecutor-florida.html",
-     "source": "The New York Times"
-    },
-    {
-     "title": "DeSantis fires elected state attorney looking into his Hope Florida scandal",
-     "url": "https://www.ms.now/opinion/desantis-fires-elected-state-attorney-looking-into-his-hope-florida-scandal",
-     "source": "MS NOW"
-    }
-   ]
-  },
-  {
-   "topic": "mystery virus",
-   "traffic_label": "200+",
-   "traffic": 200,
-   "published": "2026-12-23T13:10:00+00:00",
+   "topic": "mers virus",
+   "traffic_label": "10000+",
+   "traffic": 10000,
+   "published": "2026-12-23T22:10:00+00:00",
    "news": [
     {
      "title": "What to Know About the Mysterious New MERS Cases in China",
@@ -105,129 +197,37 @@
      "source": "The New York Times"
     },
     {
-     "title": "China reports 3 MERS-CoV cases, including 1 death: What to know about the virus and how it spreads",
-     "url": "https://www.wfla.com/news/national/china-reports-3-mers-cov-cases-including-1-death-what-to-know-about-the-virus-and-how-it-spreads/",
-     "source": "WFLA"
-    },
-    {
      "title": "Source of Mers virus cases in China remains unexplained",
      "url": "https://www.bbc.com/news/articles/cjn55ze74y5vo",
      "source": "BBC"
-    }
-   ]
-  },
-  {
-   "topic": "is the stock market open on christmas eve",
-   "traffic_label": "100+",
-   "traffic": 100,
-   "published": "2026-12-23T13:10:00+00:00",
-   "news": [
-    {
-     "title": "Christmas Day in South Florida 2026: What's open and closed",
-     "url": "https://www.nbcmiami.com/news/local/christmas-day-in-south-florida-2026-whats-open-and-closed/3903406/",
-     "source": "NBC 6 South Florida"
     },
     {
-     "title": "What's open and closed on Christmas Eve and Christmas Day",
-     "url": "https://www.scrippsnews.com/life/holidays-and-celebrations/whats-open-and-closed-on-christmas-eve-and-christmas-day",
-     "source": "Scripps News"
-    },
-    {
-     "title": "Grocery store holiday hours: Which retailers are open and closed this Christmas",
-     "url": "https://abcnews.com/GMA/Food/Grocery-stores-open-Christmas-2026/story?id=139013162",
+     "title": "What to know about MERS cases in China after 1st cases reported in more than a decade",
+     "url": "https://abcnews.com/Health/mers-cases-china-after-1st-cases-reported-decade/story?id=139088934",
      "source": "ABC News - Breaking News, Latest News and Videos"
     }
    ]
   },
   {
-   "topic": "detroit weather",
-   "traffic_label": "100+",
-   "traffic": 100,
-   "published": "2026-12-23T13:10:00+00:00",
-   "news": [
-    {
-     "title": "Strong wind gusts & chances for strong to severe storms possible in Metro Detroit on Wednesday",
-     "url": "https://www.clickondetroit.com/weather/2026/12/23/strong-wind-gusts-chances-for-strong-to-severe-storms-possible-in-metro-detroit-on-wednesday/",
-     "source": "ClickOnDetroit | WDIV Local 4"
-    },
-    {
-     "title": "Record temperatures possible in Metro Detroit on Wednesday",
-     "url": "https://www.fox2detroit.com/news/warm-temperatures-rain-wednesday-wind-advisory-effect-overnight",
-     "source": "FOX 2 Detroit"
-    },
-    {
-     "title": "Warm, stormy Wednesday could give way to a snowy Christmas Eve",
-     "url": "https://www.detroitnews.com/story/weather/2026/12/21/warm-stormy-wednesday-could-give-way-to-snowy-christmas-eve/93341665007/",
-     "source": "The Detroit News"
-    }
-   ]
-  },
-  {
-   "topic": "elly de la cruz",
-   "traffic_label": "100+",
-   "traffic": 100,
-   "published": "2026-12-23T13:10:00+00:00",
-   "news": [
-    {
-     "title": "Yankees Blockbuster Trade Pitch Lands Elly De La Cruz But Guts Farm System",
-     "url": "https://sports.yahoo.com/mlb/articles/yankees-blockbuster-trade-pitch-lands-023755986.html",
-     "source": "Yahoo Sports"
-    },
-    {
-     "title": "Reds’ rumored asking price reveals why Red Sox-Elly de la Cruz trade talks never went anywhere",
-     "url": "https://bosoxinjection.com/reds-rumored-asking-price-reveals-why-red-sox-elly-de-la-cruz-trade-talks-never-went-anywhere",
-     "source": "BoSox Injection"
-    },
-    {
-     "title": "Dodgers prospect has some crazy comps that should force Reds to reconsider Elly De La Cruz trade stance",
-     "url": "https://blogredmachine.com/dodgers-prospect-crazy-comps-should-force-reds-reconsider-elly-de-la-cruz-trade-stance",
-     "source": "Blog Red Machine"
-    }
-   ]
-  },
-  {
-   "topic": "ashleigh banfield",
+   "topic": "sophia wilson",
    "traffic_label": "1000+",
    "traffic": 1000,
-   "published": "2026-12-23T13:00:00+00:00",
+   "published": "2026-12-23T22:00:00+00:00",
    "news": [
     {
-     "title": "The Murder of JonBenét Ramsey Rises to the No. 1 Spot in This Week’s Top 10",
-     "url": "https://www.netflix.com/tudum/articles/top-10-december-14-2026",
-     "source": "Netflix"
+     "title": "Portland Thorns MVP leaves the team. Where will Sophia Wilson go next?",
+     "url": "https://www.oregonlive.com/portland-thorns/2026/12/portland-thorns-star-sophia-wilson-leaves-the-team.html",
+     "source": "OregonLive.com"
     },
     {
-     "title": "JonBenét Ramsey's family 30 years after her murder: 'We fight for her'",
-     "url": "https://abcnews.com/GMA/News/jonbent-ramseys-family-30-years-after-murder-fight/story?id=139082660",
-     "source": "ABC News - Breaking News, Latest News and Videos"
+     "title": "NWSL free agent Sophia Wilson will not return to the Portland Thorns - The Athletic",
+     "url": "https://www.nytimes.com/athletic/7886404/2026/12/23/nwsl-uswnt-free-agent-sophia-wilson-portland-thorns/",
+     "source": "The New York Times"
     },
     {
-     "title": "‘Boogeyman’ stranger killed JonBenét Ramsey, Ashleigh Banfield says",
-     "url": "https://www.newsnationnow.com/crime/stranger-killed-jonbenet-ramsey-ashleigh-banfield-says/",
-     "source": "NewsNation"
-    }
-   ]
-  },
-  {
-   "topic": "tennis court",
-   "traffic_label": "200+",
-   "traffic": 200,
-   "published": "2026-12-23T13:00:00+00:00",
-   "news": [
-    {
-     "title": "Snake at tennis court in Indonesia leaves photographer 'too scared to get close'",
-     "url": "https://www.yahoo.com/lifestyle/pets-animals/articles/snake-tennis-court-indonesia-leaves-151100162.html",
-     "source": "Yahoo"
-    },
-    {
-     "title": "Snake at tennis court in Indonesia leaves photographer 'too scared to get close'",
-     "url": "https://www.thecooldown.com/outdoors/snake-jakarta-tennis-court-photographer-sighting/",
-     "source": "The Cool Down"
-    },
-    {
-     "title": "Wimbledon expansion moves forward after court challenge",
-     "url": "https://www.reuters.com/sports/tennis/wimbledon-expansion-plans-move-forward-after-court-challenge-2026-12-21/",
-     "source": "Reuters"
+     "title": "USWNT superstar Sophia Wilson won’t return to Portland Thorns",
+     "url": "https://www.sbnation.com/womens-sports/1140914/uswnt-superstar-sophia-wilson-wont-return-to-portland-thorns",
+     "source": "SB Nation"
     }
    ]
   }
