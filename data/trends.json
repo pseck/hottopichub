@@ -1,233 +1,233 @@
 {
- "updated": "2026-12-23T05:58:09+00:00",
+ "updated": "2026-12-23T13:45:04+00:00",
  "items": [
   {
-   "topic": "rosalia",
-   "traffic_label": "200+",
-   "traffic": 200,
-   "published": "2026-12-23T05:40:00+00:00",
-   "news": [
-    {
-     "title": "Bringing Rosalía’s ‘Lux’ to the World: Inside the Elaborate Campaign That Helped Make a Complex Orchestral Album a Top Grammy Contender",
-     "url": "https://variety.com/2026/music/news/rosalia-lux-inside-the-campaign-1236982819/",
-     "source": "Variety"
-    },
-    {
-     "title": "Video: How Rosalía Prepares to Sing in 13 Languages",
-     "url": "https://www.nytimes.com/video/podcasts/100000011350144/how-rosalia-prepares-to-sing-in-13-languages.html",
-     "source": "The New York Times"
-    },
-    {
-     "title": "Grammy-winning producer Noah Goldstein on Rosalía’s ‘very distinct vision’",
-     "url": "https://www.yahoo.com/news/videos/grammy-winning-producer-noah-goldstein-005737676.html",
-     "source": "Yahoo"
-    }
-   ]
-  },
-  {
-   "topic": "ky3 weather",
-   "traffic_label": "200+",
-   "traffic": 200,
-   "published": "2026-12-23T05:30:00+00:00",
-   "news": [
-    {
-     "title": "Ozarks travelers watch weather as holiday travel season begins",
-     "url": "https://www.ky3.com/2026/12/22/ozarks-travelers-watch-weather-holiday-travel-season-begins/",
-     "source": "KY3"
-    },
-    {
-     "title": "Quiet Monday before an active week of weather",
-     "url": "https://www.woodtv.com/weather/forecast/quiet-monday-before-an-active-week-of-weather/",
-     "source": "WOODTV.com"
-    },
-    {
-     "title": "Winter starts today but NEO won't feel winter-like until Christmas Eve",
-     "url": "https://www.news5cleveland.com/weather/winter-starts-today-but-neo-wont-feel-winter-like-until-christmas-eve",
-     "source": "News 5 Cleveland WEWS"
-    }
-   ]
-  },
-  {
-   "topic": "smiths",
-   "traffic_label": "200+",
-   "traffic": 200,
-   "published": "2026-12-23T05:30:00+00:00",
-   "news": [
-    {
-     "title": "Death of key witness could give Alex Murdaugh defense ‘huge advantage’ ahead of retrial",
-     "url": "https://www.nbcnews.com/news/us-news/death-key-witness-give-alex-murdaugh-defense-huge-advantage-ahead-retr-rcna615980",
-     "source": "NBC News"
-    },
-    {
-     "title": "‘Cousin Eddie’ Smith of Alex Murdaugh case dies, law firm says",
-     "url": "https://www.foxcarolina.com/2026/12/22/cousin-eddie-smith-alex-murdaugh-case-dies-law-firm-says/",
-     "source": "FOX Carolina News"
-    },
-    {
-     "title": "Curtis ‘Eddie’ Smith, charged in the 2021 roadside shooting of Alex Murdaugh, dies",
-     "url": "https://www.wyff4.com/article/curtis-eddie-smith-death-alex-murdaugh-roadside-shooting/74770560",
-     "source": "WYFF"
-    }
-   ]
-  },
-  {
-   "topic": "will smith",
-   "traffic_label": "200+",
-   "traffic": 200,
-   "published": "2026-12-23T05:30:00+00:00",
-   "news": [
-    {
-     "title": "Apple TV's 3-Part Sci-Fi Epic Redeems Will Smith's $353 Million Movie",
-     "url": "https://screenrant.com/foundation-apple-tv-i-robot-will-smith-asimov-adaptation/",
-     "source": "ScreenRant"
-    },
-    {
-     "title": "Apple TV's 'Unfilmable' Space Opera Series Beats Star Wars at Its Own Game",
-     "url": "https://www.cbr.com/apple-tv-foundation-beats-star-wars-at-sci-fi/",
-     "source": "Comic Book Resources"
-    },
-    {
-     "title": "Apple TV’s 30-Part Space Opera Deserves Kudos For For Reimagining A 75-Year-Old Masterpiece",
-     "url": "https://screenrant.com/apple-tv-foundation-reimagine-isaac-asimov/",
-     "source": "ScreenRant"
-    }
-   ]
-  },
-  {
-   "topic": "san jose sharks",
+   "topic": "pce report",
    "traffic_label": "2000+",
    "traffic": 2000,
-   "published": "2026-12-23T05:20:00+00:00",
+   "published": "2026-12-23T13:20:00+00:00",
    "news": [
     {
-     "title": "San Jose Sharks vs. Seattle Kraken: Game Highlights",
-     "url": "https://www.espn.com/video/clip/_/id/50865005/game-highlights",
-     "source": "ESPN"
+     "title": "Stock futures rise as release of Fed’s preferred inflation gauge looms: Live updates",
+     "url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html",
+     "source": "CNBC"
     },
     {
-     "title": "Celebrini point streak hits 13, Sharks rally past Kraken for 5th win in row",
-     "url": "https://www.nhl.com/news/san-jose-sharks-seattle-kraken-game-recap-december-22-2026",
-     "source": "NHL.com"
+     "title": "Stock market today: Dow, S&P 500, Nasdaq rise ahead of PCE inflation data",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
+     "source": "Yahoo Finance"
     },
     {
-     "title": "San Jose Sharks vs Seattle Kraken Prediction, Picks & Odds | 22 Dec 2026",
-     "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/san-jose-sharks-vs-seattle-kraken-prediction-odds-2026-12-22/",
-     "source": "Sportsgambler"
+     "title": "Stock Futures Largely Steady Ahead of U.S. Inflation Data",
+     "url": "https://www.wsj.com/finance/stocks/stock-futures-largely-steady-ahead-of-u-s-inflation-data-4beba572",
+     "source": "WSJ"
     }
    ]
   },
   {
-   "topic": "usc basketball",
-   "traffic_label": "500+",
-   "traffic": 500,
-   "published": "2026-12-23T05:20:00+00:00",
+   "topic": "2027 prime-time tv lineup changes",
+   "traffic_label": "2000+",
+   "traffic": 2000,
+   "published": "2026-12-23T13:10:00+00:00",
    "news": [
     {
-     "title": "JuJu Watkins of USC is AP women's college basketball player of the week",
-     "url": "https://www.idahostatejournal.com/sports/national/juju-watkins-of-usc-is-ap-womens-college-basketball-player-of-the-week/article_22e9f4e4-9bbe-5de6-8962-8068ddaf2b7a.html",
-     "source": "Idaho State Journal"
+     "title": "NBC, CBS and ABC Announce Major Prime-Time Changes for 2027",
+     "url": "https://www.newsweek.com/entertainment/nbc-cbs-and-abc-announce-major-prime-time-changes-for-2027-12858500",
+     "source": "Newsweek"
     },
     {
-     "title": "USC’s JuJu Watkins, Saniyah Hall Earn National Weekly Honors",
-     "url": "https://usctrojans.com/news/2026/12/22/womens-basketball-uscs-juju-watkins-saniyah-hall-earn-national-weekly-honors",
-     "source": "USC Athletics"
+     "title": "8 new network TV dramas to watch for in 2027",
+     "url": "https://ew.com/new-network-dramas-2027-12390650",
+     "source": "Entertainment Weekly"
     },
     {
-     "title": "USC basketball roundup - men, women, and NBA - December 22, 2026",
-     "url": "https://www.modbee.com/sports/article318683627.html",
-     "source": "Modesto Bee"
+     "title": "TV Talk: ‘Rookie’ heads north, ‘Baywatch’ revived, ‘Rockford’ rides again",
+     "url": "https://triblive.com/aande/movies-tv/tv-talk-rookie-heads-north-baywatch-revived-rockford-rides-again/",
+     "source": "TribLIVE.com"
     }
    ]
   },
   {
-   "topic": "sj sharks",
+   "topic": "furious",
    "traffic_label": "200+",
    "traffic": 200,
-   "published": "2026-12-23T05:20:00+00:00",
+   "published": "2026-12-23T13:10:00+00:00",
    "news": [
     {
-     "title": "Stars honor Antti Niemi",
-     "url": "https://www.nhl.com/stars/news/stars-honor-antti-niemi-122226",
-     "source": "NHL.com"
+     "title": "‘Full marks from me!’ It’s your top TV of 2026",
+     "url": "https://www.theguardian.com/tv-and-radio/2026/dec/22/full-marks-from-me-its-your-top-tv-of-2026",
+     "source": "The Guardian"
     },
     {
-     "title": "Former NHL star dead at 43 in home accident; Here’s the latest",
-     "url": "https://www.al.com/sports/2026/12/former-nhl-star-dead-at-43-in-home-accident-heres-the-latest.html",
-     "source": "AL.com"
+     "title": "The 10 Best TV Shows of 2026",
+     "url": "https://www.esquire.com/entertainment/tv/a74732358/best-tv-2026/",
+     "source": "Esquire"
     },
     {
-     "title": "Antti Niemi, first Finnish goalie to win the Stanley Cup, dies at 43 - The Athletic",
-     "url": "https://www.nytimes.com/athletic/7876795/2026/12/20/antti-niemi-blackhawks-death-finnish-goalie/",
+     "title": "My list of Best TV/Streaming series in 2026",
+     "url": "https://ericdeggans.substack.com/p/my-list-of-best-tvstreaming-series",
+     "source": "Substack"
+    }
+   ]
+  },
+  {
+   "topic": "monique worrell",
+   "traffic_label": "200+",
+   "traffic": 200,
+   "published": "2026-12-23T13:10:00+00:00",
+   "news": [
+    {
+     "title": "Gov. DeSantis suspends Monique Worrell as Orange-Osceola state attorney for 2nd time",
+     "url": "https://www.wesh.com/article/orange-osceola-state-attorney-monique-worrell-suspended/74759183",
+     "source": "WESH"
+    },
+    {
+     "title": "Ron DeSantis Suspends Elected Prosecutor in Orlando for a Second Time",
+     "url": "https://www.nytimes.com/2026/12/21/us/ron-desantis-orlando-prosecutor-florida.html",
      "source": "The New York Times"
+    },
+    {
+     "title": "DeSantis fires elected state attorney looking into his Hope Florida scandal",
+     "url": "https://www.ms.now/opinion/desantis-fires-elected-state-attorney-looking-into-his-hope-florida-scandal",
+     "source": "MS NOW"
     }
    ]
   },
   {
-   "topic": "robert eggers",
+   "topic": "mystery virus",
    "traffic_label": "200+",
    "traffic": 200,
-   "published": "2026-12-23T05:20:00+00:00",
+   "published": "2026-12-23T13:10:00+00:00",
    "news": [
     {
-     "title": "‘Werwulf’ Filmmaker Robert Eggers on Making 2026’s Most Hardcore Studio Film: “It Is Remarkable That Focus Greenlit This”",
-     "url": "https://www.hollywoodreporter.com/movies/movie-features/werwulf-robert-eggers-deleted-scene-1236782528/",
-     "source": "The Hollywood Reporter"
+     "title": "What to Know About the Mysterious New MERS Cases in China",
+     "url": "https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html",
+     "source": "The New York Times"
     },
     {
-     "title": "‘Werwulf’ Director Robert Eggers Explains His “Bleak, Merciless, Grim, Violent” New Movie",
-     "url": "https://www.vanityfair.com/story/robert-eggers-werwulf-interview",
-     "source": "Vanity Fair"
+     "title": "China reports 3 MERS-CoV cases, including 1 death: What to know about the virus and how it spreads",
+     "url": "https://www.wfla.com/news/national/china-reports-3-mers-cov-cases-including-1-death-what-to-know-about-the-virus-and-how-it-spreads/",
+     "source": "WFLA"
     },
     {
-     "title": "4 Books to Read After Watching WERWULF",
-     "url": "https://bookriot.com/books-like-werwulf/",
-     "source": "Book Riot"
+     "title": "Source of Mers virus cases in China remains unexplained",
+     "url": "https://www.bbc.com/news/articles/cjn55ze74y5vo",
+     "source": "BBC"
     }
    ]
   },
   {
-   "topic": "alabama state basketball",
+   "topic": "is the stock market open on christmas eve",
+   "traffic_label": "100+",
+   "traffic": 100,
+   "published": "2026-12-23T13:10:00+00:00",
+   "news": [
+    {
+     "title": "Christmas Day in South Florida 2026: What's open and closed",
+     "url": "https://www.nbcmiami.com/news/local/christmas-day-in-south-florida-2026-whats-open-and-closed/3903406/",
+     "source": "NBC 6 South Florida"
+    },
+    {
+     "title": "What's open and closed on Christmas Eve and Christmas Day",
+     "url": "https://www.scrippsnews.com/life/holidays-and-celebrations/whats-open-and-closed-on-christmas-eve-and-christmas-day",
+     "source": "Scripps News"
+    },
+    {
+     "title": "Grocery store holiday hours: Which retailers are open and closed this Christmas",
+     "url": "https://abcnews.com/GMA/Food/Grocery-stores-open-Christmas-2026/story?id=139013162",
+     "source": "ABC News - Breaking News, Latest News and Videos"
+    }
+   ]
+  },
+  {
+   "topic": "detroit weather",
+   "traffic_label": "100+",
+   "traffic": 100,
+   "published": "2026-12-23T13:10:00+00:00",
+   "news": [
+    {
+     "title": "Strong wind gusts & chances for strong to severe storms possible in Metro Detroit on Wednesday",
+     "url": "https://www.clickondetroit.com/weather/2026/12/23/strong-wind-gusts-chances-for-strong-to-severe-storms-possible-in-metro-detroit-on-wednesday/",
+     "source": "ClickOnDetroit | WDIV Local 4"
+    },
+    {
+     "title": "Record temperatures possible in Metro Detroit on Wednesday",
+     "url": "https://www.fox2detroit.com/news/warm-temperatures-rain-wednesday-wind-advisory-effect-overnight",
+     "source": "FOX 2 Detroit"
+    },
+    {
+     "title": "Warm, stormy Wednesday could give way to a snowy Christmas Eve",
+     "url": "https://www.detroitnews.com/story/weather/2026/12/21/warm-stormy-wednesday-could-give-way-to-snowy-christmas-eve/93341665007/",
+     "source": "The Detroit News"
+    }
+   ]
+  },
+  {
+   "topic": "elly de la cruz",
+   "traffic_label": "100+",
+   "traffic": 100,
+   "published": "2026-12-23T13:10:00+00:00",
+   "news": [
+    {
+     "title": "Yankees Blockbuster Trade Pitch Lands Elly De La Cruz But Guts Farm System",
+     "url": "https://sports.yahoo.com/mlb/articles/yankees-blockbuster-trade-pitch-lands-023755986.html",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "Reds’ rumored asking price reveals why Red Sox-Elly de la Cruz trade talks never went anywhere",
+     "url": "https://bosoxinjection.com/reds-rumored-asking-price-reveals-why-red-sox-elly-de-la-cruz-trade-talks-never-went-anywhere",
+     "source": "BoSox Injection"
+    },
+    {
+     "title": "Dodgers prospect has some crazy comps that should force Reds to reconsider Elly De La Cruz trade stance",
+     "url": "https://blogredmachine.com/dodgers-prospect-crazy-comps-should-force-reds-reconsider-elly-de-la-cruz-trade-stance",
+     "source": "Blog Red Machine"
+    }
+   ]
+  },
+  {
+   "topic": "ashleigh banfield",
    "traffic_label": "1000+",
    "traffic": 1000,
-   "published": "2026-12-23T05:10:00+00:00",
+   "published": "2026-12-23T13:00:00+00:00",
    "news": [
     {
-     "title": "Alabama State vs Hawaii Prediction, Picks & Odds | 22 Dec 2026",
-     "url": "https://www.sportsgambler.com/betting-tips/basketball/alabama-state-hornets-vs-hawaii-rainbow-warriors-prediction-odds-2026-12-22/",
-     "source": "Sportsgambler"
+     "title": "The Murder of JonBenét Ramsey Rises to the No. 1 Spot in This Week’s Top 10",
+     "url": "https://www.netflix.com/tudum/articles/top-10-december-14-2026",
+     "source": "Netflix"
     },
     {
-     "title": "Men's Basketball Concludes NonCon Schedule Versus Alabama State",
-     "url": "https://hawaiiathletics.com/news/2026/12/21/mens-basketball-concludes-noncon-schedule-versus-alabama-state.aspx",
-     "source": "Hawaii athletics"
+     "title": "JonBenét Ramsey's family 30 years after her murder: 'We fight for her'",
+     "url": "https://abcnews.com/GMA/News/jonbent-ramseys-family-30-years-after-murder-fight/story?id=139082660",
+     "source": "ABC News - Breaking News, Latest News and Videos"
     },
     {
-     "title": "Hawai’i vs. Alabama State Preview: Hornets Enter Wednesday as Heavy Underdogs",
-     "url": "https://athlonsports.com/college-basketball/alabama-state-hornets-at-hawaii-rainbow-warriors-ncaab-prediction-picks-odds-dec23-2026",
-     "source": "Athlon Sports"
+     "title": "‘Boogeyman’ stranger killed JonBenét Ramsey, Ashleigh Banfield says",
+     "url": "https://www.newsnationnow.com/crime/stranger-killed-jonbenet-ramsey-ashleigh-banfield-says/",
+     "source": "NewsNation"
     }
    ]
   },
   {
-   "topic": "santi aldama",
+   "topic": "tennis court",
    "traffic_label": "200+",
    "traffic": 200,
-   "published": "2026-12-23T05:10:00+00:00",
+   "published": "2026-12-23T13:00:00+00:00",
    "news": [
     {
-     "title": "Santi Aldama shows why the Mavs traded for his services",
-     "url": "https://www.nba.com/mavs/news/santi-aldama-showed-why-the-mavs-traded-for-his-services-this-past-summer",
-     "source": "NBA.com"
+     "title": "Snake at tennis court in Indonesia leaves photographer 'too scared to get close'",
+     "url": "https://www.yahoo.com/lifestyle/pets-animals/articles/snake-tennis-court-indonesia-leaves-151100162.html",
+     "source": "Yahoo"
     },
     {
-     "title": "Santi Aldama brings a different dimension to the Mavericks",
-     "url": "https://www.mavsmoneyball.com/mavericks-analysis/64691/santi-aldama-brings-a-different-dimension-to-the-mavericks",
-     "source": "Mavs Moneyball"
+     "title": "Snake at tennis court in Indonesia leaves photographer 'too scared to get close'",
+     "url": "https://www.thecooldown.com/outdoors/snake-jakarta-tennis-court-photographer-sighting/",
+     "source": "The Cool Down"
     },
     {
-     "title": "Stephen Curry (elbow) ruled out Wednesday",
-     "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-16/stephen-curry-elbow-ruled-out-wednesday",
-     "source": "NBC Sports"
+     "title": "Wimbledon expansion moves forward after court challenge",
+     "url": "https://www.reuters.com/sports/tennis/wimbledon-expansion-plans-move-forward-after-court-challenge-2026-12-21/",
+     "source": "Reuters"
     }
    ]
   }
