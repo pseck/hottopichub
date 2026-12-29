@@ -1,208 +1,217 @@
 {
- "updated": "2026-12-29T07:03:09+00:00",
+ "updated": "2026-12-29T19:56:00+00:00",
  "items": [
   {
-   "topic": "power",
-   "traffic_label": "10000+",
-   "traffic": 10000,
-   "published": "2026-12-29T06:50:00+00:00",
+   "topic": "premier league schedule",
+   "traffic_label": "1000+",
+   "traffic": 1000,
+   "published": "2026-12-29T19:40:00+00:00",
    "news": [
     {
-     "title": "Multiple dead as bomb cyclone nor’easter hammers East Coast",
-     "url": "https://www.cnn.com/2026/12/27/weather/live-news/northeast-mid-atlantic-noreaster-after-christmas",
+     "title": "Premier League predictions: Man Utd vs Sunderland, Villa vs Liverpool and rest of GW18",
+     "url": "https://www.nytimes.com/athletic/7894181/2026/12/29/premier-league-predictions-gw18/",
+     "source": "The New York Times"
+    },
+    {
+     "title": "Ten KEY questions for Matchweek 18's fixtures",
+     "url": "https://www.premierleague.com/en/news/4809284/ten-key-questions-for-matchweek-18-fixtures-including-aston-villa-v-liverpool",
+     "source": "Premier League"
+    },
+    {
+     "title": "Premier League talking points as Spurs face Brighton test, Man Utd chase back-to-back wins, Aston Villa and Liverpool prepare for shoot-out",
+     "url": "https://www.skysports.com/football/news/13628032/premier-league-talking-points-as-spurs-face-brighton-test-man-utd-chase-back-to-back-wins-aston-villa-and-liverpool-prepare-for-shoot-out",
+     "source": "Sky Sports"
+    }
+   ]
+  },
+  {
+   "topic": "southampton vs west ham",
+   "traffic_label": "500+",
+   "traffic": 500,
+   "published": "2026-12-29T19:40:00+00:00",
+   "news": [
+    {
+     "title": "Southampton vs West Ham United: Championship stats & head-to-head",
+     "url": "https://www.bbc.com/sport/football/live/c6399nenzn13t",
+     "source": "BBC"
+    },
+    {
+     "title": "Starting XI | Souček set for 300th West Ham appearance at Southampton",
+     "url": "https://www.whufc.com/en/news/starting-xi-or-soucek-set-for-300th-west-ham-appearance-at-southampton",
+     "source": "West Ham United"
+    },
+    {
+     "title": "Preview: Southampton vs West Ham United - prediction, team news, lineups",
+     "url": "https://www.sportsmole.co.uk/football/southampton/preview/southampton-vs-west-ham-prediction-team-news-lineups_611929.html",
+     "source": "Sports Mole"
+    }
+   ]
+  },
+  {
+   "topic": "omar marmoush",
+   "traffic_label": "200+",
+   "traffic": 200,
+   "published": "2026-12-29T19:40:00+00:00",
+   "news": [
+    {
+     "title": "Tottenham coach Roberto De Zerbi says Omar Marmoush 'not doing enough'",
+     "url": "https://www.usatoday.com/story/sports/soccer/epl/2026/12/26/roberto-de-zerbi-omar-marmoush-tottenham-criticism/93383018007/",
+     "source": "USA Today"
+    },
+    {
+     "title": "'We are in the Premier League!' - Roberto De Zerbi demands more 'combat' from Omar Marmoush after Tottenham star was axed for Bournemouth win",
+     "url": "https://www.yardbarker.com/soccer/articles/we_are_in_the_premier_league_roberto_de_zerbi_demands_more_combat_from_omar_marmoush_after_tottenham_star_was_axed_for_bournemouth_win/s1_17790_44772599",
+     "source": "Yardbarker"
+    },
+    {
+     "title": "Tottenham boss Roberto De Zerbi demands more from Omar Marmoush as forward earns recall for Brighton clash",
+     "url": "https://www.yardbarker.com/soccer/articles/tottenham_boss_roberto_de_zerbi_demands_more_from_omar_marmoush_as_forward_earns_recall_for_brighton_clash/s1_17790_44769236",
+     "source": "Yardbarker"
+    }
+   ]
+  },
+  {
+   "topic": "donnarumma",
+   "traffic_label": "200+",
+   "traffic": 200,
+   "published": "2026-12-29T19:40:00+00:00",
+   "news": [
+    {
+     "title": "Gianluigi Donnarumma dropped by Enzo Maresca for Man City clash vs. Everton",
+     "url": "https://www.espn.com/soccer/story/_/id/50911824/gianluigi-donnarumma-dropped-man-city-everton",
+     "source": "ESPN"
+    },
+    {
+     "title": "Donnarumma’s yips leaves reluctant Maresca with no choice but to act | John Brewin",
+     "url": "https://www.theguardian.com/football/2026/dec/29/gianluigi-donnarumma-mistakes-errors-manchester-city-enzo-maresca",
+     "source": "The Guardian"
+    },
+    {
+     "title": "Geronimo Rulli: Who is the Manchester City goalkeeper set to replace Gianluigi Donnarumma in Enzo Maresca's side?",
+     "url": "https://www.skysports.com/football/news/13627816/geronimo-rulli-who-is-the-manchester-city-goalkeeper-set-to-replace-gianluigi-donnarumma-in-enzo-marescas-side",
+     "source": "Sky Sports"
+    }
+   ]
+  },
+  {
+   "topic": "middlesbrough vs bolton",
+   "traffic_label": "200+",
+   "traffic": 200,
+   "published": "2026-12-29T19:40:00+00:00",
+   "news": [
+    {
+     "title": "Middlesbrough vs Bolton Wanderers: Championship stats & head-to-head",
+     "url": "https://www.bbc.com/sport/football/live/cw6224x4nj0vt",
+     "source": "BBC"
+    },
+    {
+     "title": "Middlesbrough vs Bolton Prediction, Betting Tips, Lineups & Odds | 29 Dec 2026",
+     "url": "https://www.sportsgambler.com/betting-tips/football/middlesbrough-vs-bolton-prediction-lineups-odds-2026-12-29/",
+     "source": "Sportsgambler"
+    },
+    {
+     "title": "Preview: Middlesbrough vs Bolton Wanderers - prediction, team news, lineups",
+     "url": "https://www.sportsmole.co.uk/football/middlesbrough/preview/middlesbrough-vs-bolton-prediction-team-news-lineups_611869.html",
+     "source": "Sports Mole"
+    }
+   ]
+  },
+  {
+   "topic": "leyton orient vs leicester city",
+   "traffic_label": "200+",
+   "traffic": 200,
+   "published": "2026-12-29T19:40:00+00:00",
+   "news": [
+    {
+     "title": "Leyton Orient vs Leicester City: League One stats & head-to-head",
+     "url": "https://www.bbc.com/sport/football/live/c8p335r5kwlrt",
+     "source": "BBC"
+    },
+    {
+     "title": "Leyton Orient vs Leicester: Lineups, Prediction, Odds & Bet Builder Tip",
+     "url": "https://www.whoscored.com/articles/05ufmOkyp0uUgYUdlWjDeA/show/cng111-20261229-leyton-orient-vs-leicester-prediction-1798545117",
+     "source": "WhoScored.com"
+    },
+    {
+     "title": "Period of silence set for ahead of Leicester City fixture",
+     "url": "https://www.leytonorient.com/news/2026/december/28/period-of-silence-ahead-of-leicester-city-fixture/",
+     "source": "Leyton Orient FC"
+    }
+   ]
+  },
+  {
+   "topic": "houston christian vs oklahoma st",
+   "traffic_label": "200+",
+   "traffic": 200,
+   "published": "2026-12-29T19:30:00+00:00",
+   "news": [
+    {
+     "title": "Houston Christian vs Oklahoma State Prediction, Picks & Odds | 29 Dec 2026",
+     "url": "https://www.sportsgambler.com/betting-tips/basketball/houston-christian-huskies-vs-oklahoma-state-cowboys-prediction-odds-2026-12-29/",
+     "source": "Sportsgambler"
+    },
+    {
+     "title": "Hoops Preview: TV Info, Team Stats and Projected Lineups for OSU-Houston Christian",
+     "url": "https://pistolsfiringblog.com/hoops-preview-tv-info-team-stats-and-projected-lineups-for-osu-houston-christian/",
+     "source": "Pistols Firing"
+    },
+    {
+     "title": "Houston Christian Huskies vs Oklahoma State Cowboys Picks, Prop Bets For December 29, 2026 - NCAAB Predictions",
+     "url": "https://www.covers.com/sport/basketball/ncaab/matchup/389929/picks",
+     "source": "Covers.com"
+    }
+   ]
+  },
+  {
+   "topic": "uniuni",
+   "traffic_label": "200+",
+   "traffic": 200,
+   "published": "2026-12-29T19:30:00+00:00",
+   "news": [
+    {
+     "title": "Customers hate using SpeedX and UniUni. Small businesses say they have no choice",
+     "url": "https://www.cnn.com/2026/12/29/business/speedx-uniuni-small-businesses-shipping",
      "source": "CNN"
     },
     {
-     "title": "Storm kills at least three on US East Coast, strands drivers in heavy snow",
-     "url": "https://www.aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow",
-     "source": "Al Jazeera"
+     "title": "Waiting on a Christmas package? It may be stuck in this huge N.J. warehouse.",
+     "url": "https://www.nj.com/news/2026/12/waiting-on-a-christmas-package-it-may-be-stuck-in-this-huge-nj-warehouse.html",
+     "source": "NJ.com"
     },
     {
-     "title": "Nor’easter leaves 14,000 BGE customers without power",
-     "url": "https://www.wbaltv.com/article/central-maryland-dec-28-noreaster-power-outages-bge/74805427",
-     "source": "WBAL-TV"
-    }
-   ]
-  },
-  {
-   "topic": "san francisco weather",
-   "traffic_label": "500+",
-   "traffic": 500,
-   "published": "2026-12-29T06:40:00+00:00",
-   "news": [
-    {
-     "title": "Storm live updates: Flood Watch in effect for entire Bay Area; Blizzard Warning for Sierra Nevada",
-     "url": "https://abc7news.com/live-updates/bay-area-weather-live-updates-flood-watch-effect-entire-region-storm-dump-several-feet-snow-sierra-nevada/20202007/",
-     "source": "ABC7 Bay Area"
-    },
-    {
-     "title": "Bay Area braces for week of damaging winds, heavy rain and more flooding",
-     "url": "https://www.nbcbayarea.com/news/local/new-bay-area-storm-series-flooding-monday-tuesday/4196329/",
-     "source": "NBC Bay Area"
-    },
-    {
-     "title": "Bay Area storm updates",
-     "url": "https://www.kron4.com/weather/rain-returns-monday-ahead-of-wet-windy-week/",
-     "source": "KRON4"
-    }
-   ]
-  },
-  {
-   "topic": "buzzfeed",
-   "traffic_label": "100+",
-   "traffic": 100,
-   "published": "2026-12-29T06:40:00+00:00",
-   "news": [
-    {
-     "title": "21 Trends From This Year That Pissed People Off BIG TIME",
-     "url": "https://sg.style.yahoo.com/21-trends-pissed-people-off-013103511.html",
-     "source": "Yahoo Lifestyle Singapore"
-    },
-    {
-     "title": "Love or Hate Them: These Were The 9 Most Divisive Trends of 2026",
-     "url": "https://www.whowhatwear.com/fashion/trends/2026-most-divisive-trends",
-     "source": "Who What Wear"
-    },
-    {
-     "title": "23 \"Then Vs. Now\" Photos Of Celebs Who Looked Different After Becoming Famous",
-     "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/23-then-vs-now-photos-001602364.html",
-     "source": "Yahoo"
-    }
-   ]
-  },
-  {
-   "topic": "stable ronaldo",
-   "traffic_label": "200+",
-   "traffic": 200,
-   "published": "2026-12-29T06:30:00+00:00",
-   "news": [
-    {
-     "title": "StableRonaldo announces extreme 72-hour isolation challenge to end 2026",
-     "url": "https://www.sportskeeda.com/us/streamers/news-stableronaldo-announces-extreme-72-hour-isolation-challenge-end-2026",
-     "source": "Sportskeeda"
-    },
-    {
-     "title": "StableRonaldo spending the rest of 2026 isolated in white room with zero human interaction",
-     "url": "https://www.dexerto.com/twitch/stableronaldo-spending-the-rest-of-2026-isolated-in-white-room-with-zero-human-interaction-3439674/",
-     "source": "Dexerto"
-    }
-   ]
-  },
-  {
-   "topic": "a24",
-   "traffic_label": "100+",
-   "traffic": 100,
-   "published": "2026-12-29T06:30:00+00:00",
-   "news": [
-    {
-     "title": "A24’s R-Rated Florida Crime Thriller Is Basically GTA 6, and It’s Free to Stream",
-     "url": "https://www.polygon.com/spring-breakers-gta-6-a24-free-pluto-tv/",
-     "source": "Polygon.com"
-    },
-    {
-     "title": "A24’s R-Rated Florida Crime Thriller Is Practically GTA 6, and It Streams Free",
-     "url": "https://egamers.io/a24s-r-rated-florida-crime-thriller-is-practically-gta-6-and-it-streams-free/",
-     "source": "eGamers.io"
-    },
-    {
-     "title": "A24’s R-Rated Florida Crime Thriller Is Basically GTA 6, and It’s Free to Stream",
-     "url": "https://www.yahoo.com/entertainment/movies/articles/a24-r-rated-florida-crime-230017120.html",
-     "source": "Yahoo"
-    }
-   ]
-  },
-  {
-   "topic": "weather san diego",
-   "traffic_label": "200+",
-   "traffic": 200,
-   "published": "2026-12-29T06:20:00+00:00",
-   "news": [
-    {
-     "title": "El Niño Could Bring Heavy Rain, Flooding to San Diego County",
-     "url": "https://www.countynewscenter.com/el-nino-could-bring-heavy-rain-flooding-to-san-diego-county/",
-     "source": "San Diego County News Center"
-    },
-    {
-     "title": "NWS San Diego & City's Office of Emergency Services discuss the impact of upcoming weather systems",
-     "url": "https://www.10news.com/news/local-news/nws-san-diego-citys-office-of-emergency-services-discuss-the-impact-of-upcoming-weather-systems",
+     "title": "'Is this even a real company?': The little-known shippers behind your late packages",
+     "url": "https://www.10news.com/news/is-this-even-a-real-company-the-little-known-shippers-behind-your-late-packages",
      "source": "10News.com"
-    },
-    {
-     "title": "Heavy rain, big winds and strong surf to hit San Diego County",
-     "url": "https://www.sandiegouniontribune.com/2026/12/28/heavy-rain-big-winds-and-strong-surf-to-hit-san-diego-county-starting-monday/",
-     "source": "San Diego Union-Tribune"
     }
    ]
   },
   {
-   "topic": "when is new years eve",
-   "traffic_label": "100+",
-   "traffic": 100,
-   "published": "2026-12-29T06:20:00+00:00",
-   "news": [
-    {
-     "title": "New Year’s Eve events in Philadelphia area: Fireworks, food, parties and concerts",
-     "url": "https://www.fox29.com/news/new-years-eve-events-philadelphia-area-fireworks-parties-concerts",
-     "source": "FOX 29 Philadelphia"
-    },
-    {
-     "title": "The best New Year’s Eve concerts in Philly, plus Alanis Morissette, Fantastic Cat, and Samara Joy",
-     "url": "https://www.inquirer.com/entertainment/music/new-years-eve-concerts-philadelphia-tigers-jaw-alanis-morissette-20261225.html",
-     "source": "Inquirer.com"
-    },
-    {
-     "title": "New Year’s Eve guide; Tips for foster care youth getting documents; Philly teacher honored | Morning Roundup",
-     "url": "https://billypenn.com/2026/12/28/new-years-eve-guide-philly-foster-care-youth-documents-morning-roundup/",
-     "source": "Billy Penn at WHYY"
-    }
-   ]
-  },
-  {
-   "topic": "natalie portman",
+   "topic": "lance bass",
    "traffic_label": "200+",
    "traffic": 200,
-   "published": "2026-12-29T06:20:00+00:00",
-   "news": [
-    {
-     "title": "Extended Cut of Natalie Portman’s Raunchy R-Rated Fantasy Finds New Streaming Home",
-     "url": "https://www.comingsoon.net/movies/news/2251231-your-highness-extended-cut-natalie-portman-movie-hbo-max-release-date",
-     "source": "ComingSoon.net"
-    }
-   ]
+   "published": "2026-12-29T19:30:00+00:00",
+   "news": []
   },
   {
-   "topic": "lea seydoux",
-   "traffic_label": "200+",
-   "traffic": 200,
-   "published": "2026-12-29T06:20:00+00:00",
+   "topic": "everton vs man city",
+   "traffic_label": "10000+",
+   "traffic": 10000,
+   "published": "2026-12-29T19:20:00+00:00",
    "news": [
     {
-     "title": "Léa Seydoux and Adèle Exarchopoulos say they were told to stay quiet to protect ‘Blue Is the Warmest Colour’ awards hopes",
-     "url": "https://digg.com/entertainment/qfhq2dbe",
-     "source": "Digg"
-    }
-   ]
-  },
-  {
-   "topic": "lamelo ball",
-   "traffic_label": "1000+",
-   "traffic": 1000,
-   "published": "2026-12-29T06:10:00+00:00",
-   "news": [
-    {
-     "title": "LaMelo Ball's Baby Mama Ana Montana Indicted On Drug Charges",
-     "url": "https://www.tmz.com/2026/12/28/ana-montana-indicted-felony-drug-charges/",
-     "source": "TMZ"
+     "title": "Everton v Manchester City: Premier League – live",
+     "url": "https://www.theguardian.com/football/live/2026/dec/29/everton-v-manchester-city-premier-league-live",
+     "source": "The Guardian"
     },
     {
-     "title": "TSR Staff China! @China_lovelace _____________________________________ #Roomies, there’s a new development in #AnaMontana’s prescription drug case. According to @tmztv, court documents state that the mother of LaMelo Ball’s son has been in",
-     "url": "https://www.instagram.com/p/DhgtPIGmBjD/",
-     "source": "Instagram"
+     "title": "Everton vs Man City LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
+     "url": "https://www.skysports.com/football/live-blog/13610535/everton-vs-man-city-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
+     "source": "Sky Sports"
     },
     {
-     "title": "LaMelo Ball’s girlfriend Ana Montana indicted on felony drug charges",
-     "url": "https://www.yahoo.com/entertainment/celebrity/articles/lamelo-ball-girlfriend-ana-montana-031536305.html",
-     "source": "Yahoo"
+     "title": "Everton vs Manchester City live updates: Latest team news as Donnarumma, Barry dropped for Premier League match",
+     "url": "https://www.nytimes.com/athletic/live-blogs/everton-vs-manchester-city-live-updates-premier-league-score-result/BnQRrZXtqsRB/",
+     "source": "The New York Times"
     }
    ]
   }
